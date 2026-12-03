@@ -538,6 +538,20 @@
     ]
   },
   {
+    "host": "deichman.no",
+    "category": "kommunal-annen",
+    "orgs": [
+      {
+        "orgnr": "919770775",
+        "name": "OSLO KOMMUNE DEICHMAN BIBLIOTEK",
+        "orgForm": "ORGL",
+        "sector": "6500",
+        "municipality": "OSLO",
+        "source": "wikidata"
+      }
+    ]
+  },
+  {
     "host": "domkirkeodden.no",
     "category": "kommunal-annen",
     "orgs": [
@@ -1578,6 +1592,20 @@
         "sector": "6100",
         "municipality": "OSLO",
         "source": "wikidata"
+      }
+    ]
+  },
+  {
+    "host": "lillesandfolkebibliotek.no",
+    "category": "kommunal-annen",
+    "orgs": [
+      {
+        "name": "Lillesand folkebibliotek",
+        "orgForm": "",
+        "sector": "6500",
+        "municipality": "LILLESAND",
+        "source": "wikidata",
+        "parent": "LILLESAND KOMMUNE"
       }
     ]
   },
@@ -2984,6 +3012,20 @@
         "sector": "6100",
         "municipality": "OSLO",
         "source": "manuell"
+      }
+    ]
+  },
+  {
+    "host": "uso.no",
+    "category": "stat",
+    "orgs": [
+      {
+        "name": "Universitetets symfoniorkester Oslo",
+        "orgForm": "",
+        "sector": "6100",
+        "municipality": "OSLO",
+        "source": "wikidata",
+        "parent": "UNIVERSITETET I OSLO"
       }
     ]
   },
@@ -5686,20 +5728,6 @@
         "sector": "6500",
         "municipality": "LINDESNES",
         "source": "brreg"
-      }
-    ]
-  },
-  {
-    "host": "www.deichman.no",
-    "category": "kommunal-annen",
-    "orgs": [
-      {
-        "orgnr": "919770775",
-        "name": "OSLO KOMMUNE DEICHMAN BIBLIOTEK",
-        "orgForm": "ORGL",
-        "sector": "6500",
-        "municipality": "OSLO",
-        "source": "wikidata"
       }
     ]
   },
@@ -13327,11 +13355,11 @@
         "source": "brreg"
       },
       {
-        "orgnr": "976987861",
+        "orgnr": "976995333",
         "name": "MO SOKN",
         "orgForm": "KIRK",
         "sector": "6500",
-        "municipality": "SØR-ODAL",
+        "municipality": "MODALEN",
         "source": "brreg"
       },
       {
