@@ -4,7 +4,7 @@ afk.no,,AKERSHUS FYLKESKOMMUNE,930580783,fylkeskommune,tls13,2026-10-27,TLS 1.3,
 agderarbeidsmiljo.no,,AGDER ARBEIDSMILJØ IKS,984959206,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-03-01,true,false,,
 agderfk.no,,AGDER FYLKESKOMMUNE,921707134,fylkeskommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,true,,
 agderkomrev.no,,AGDER KOMMUNEREVISJON IKS,987183918,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,ECDSA-P-256,Let's Encrypt,2027-02-25,true,false,,
-agderrenovasjon.no,,AGDER RENOVASJON IKS,997765494,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2026-12-27,true,false,,
+agderrenovasjon.no,,AGDER RENOVASJON IKS,997765494,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-03-10,true,false,,
 ah.kirken.no,,AURSKOG SOKN,976986474,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-20,true,false,,
 alesund.kommune.no,,ÅLESUND KOMMUNE,929911709,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,true,,
 altinn.no,,Altinn (Digdir),991825827,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-03-07,true,false,Cloudflare,
@@ -25,7 +25,7 @@ barnevernvakten.no,,BARNEVERNVAKTEN ROMERIKE - ØST POLITIDISTRIKT,980440834,kom
 beaivvas.no,,BEAIVVAS SAMI NASUNALATEAHTER AS,944264957,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-11,true,false,,
 bells.uib.no,,Bergen Language and Linguistics Studies,,stat,tls13,2026-11-14,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-22,true,false,,
 bfe.oslo.kommune.no,,OSLO KOMMUNE BARNE- OG FAMILIEETATEN,976819896,kommunal-annen,error,2026-10-27,,,,,,,false,false,,tidsavbrudd
-bjerkreimkyrkja.no,,BJERKREIM SOKN,976993500,kirke,pqc,2026-12-09,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-10,true,false,,
+bjerkreimkyrkja.no,,BJERKREIM SOKN,976993500,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-10,true,false,,
 boap.uib.no,,Early Modern Culture Online,,stat,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-22,true,false,,
 borgund.menighet.no,,BORGUND SOKN,976996917,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-01,true,false,,
 bpsnord.no,,BOMPENGESELSKAP NORD AS,817919472,stat,pqc,2026-10-28,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-02-13,true,false,Cloudflare,
@@ -72,7 +72,7 @@ hisoy.menighet.no,,HISØY SOKN,976992113,kirke,tls13,2026-10-27,TLS 1.3,CurveP38
 histreg.no,,Historisk befolkningsregister,,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Hellenic Academic and Research Institutions CA,2027-04-11,true,true,,
 hol.kirken.no,,DAGALI OG SKURDALEN SOKN,976990056,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-05,true,false,,
 hole.kirken.no,,HOLE SOKN,976989945,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-30,true,false,Cloudflare,
-hustadvika.kommune.no,,HUSTADVIKA KOMMUNE,921133642,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+hustadvika.kommune.no,,HUSTADVIKA KOMMUNE,921133642,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-13,true,true,Azure Front Door,
 hvl.no,,HØGSKULEN PÅ VESTLANDET,917641404,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-23,true,false,Cloudflare,
 idporten.no,,ID-porten (Digdir),991825827,stat,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,RSA-2048,DigiCert Inc,2026-12-19,true,true,,
 iktnh.no,,IKT NORDHORDLAND KOMMUNALT OPPGÅVEFELLESSKAP,923971890,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-03-07,true,true,Cloudflare,
@@ -80,7 +80,7 @@ ilen.kirken.trondheim.no,,ILEN SOKN,976998138,kirke,error,2026-10-27,,,,,,,false
 innherredrenovasjon.no,,INNHERRED RENOVASJON IKS,971217391,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-24,true,false,Cloudflare,
 innlandet-energi.no,,INNLANDET ENERGI HOLDING AS,922320918,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-10,true,true,Cloudflare,
 innlandstrafikk.no,,Innlandstrafikk,,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-16,true,true,,
-ivar.no,,IVAR IKS,871035032,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-24,true,false,,
+ivar.no,,IVAR IKS,871035032,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-03-10,true,false,,
 jomfrulandnasjonalpark.no,,JOMFRULAND NASJONALPARK,921645996,stat,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-384,Let's Encrypt,2027-01-20,true,false,,
 jondalkyrkje.no,,JONDAL SOKN,976994841,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-07,true,false,,
 journal.uia.no,,Early Modern Culture Online,,stat,tls13,2026-11-20,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-03-07,true,false,,
@@ -89,6 +89,7 @@ journals.uis.no,,Comparative social work,,stat,pqc,2026-11-09,TLS 1.3,X25519MLKE
 jper.uib.no,,Journal of Prison Education and Reentry,,stat,pqc,2026-11-25,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-30,true,true,,
 kampenkirke.no,,KAMPEN SOKN,976987314,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-15,true,false,,
 kartverket.no,,STATENS KARTVERK,971040238,stat,pqc,2026-12-07,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,"DigiCert, Inc.",2027-06-09,true,false,,
+kdir.no,,KLARERINGSDIREKTORATET,918929673,stat,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,osl-cl1-web-frontend-102.no1.essentialhosting.local,2036-05-15,false,false,,
 khio.no,,KUNSTHØGSKOLEN I OSLO,977027233,stat,tls13,2026-10-27,TLS 1.3,X25519,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-18,true,true,,
 kinn.kommune.no,,KINN KOMMUNE,820956532,kommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,true,,
 kirke.no,,TUFT SOKN,976989791,kirke,error,2026-10-27,,,,,,,false,false,,tidsavbrudd
@@ -124,7 +125,7 @@ nkim.museum.no,,STIFTELSEN NORDENFJELDSKE KUNSTINDUSTRIMUSEUM,971434007,kommunal
 nokgjovik.no,,NOK. GJØVIK. IKS,990808767,kommunal-annen,pqc,2026-10-29,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-27,true,true,,
 norasenteret.no,,NORASENTERET SENTER MOT VOLD OG SEKSUELLE OVERGREP I ØST-FINNMARK IKS,981463765,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-12,true,true,,
 nordtromsportalen.no,,NORD-TROMS INTERKOMMUNALE POLITISKE RÅD,930759813,kommunal-annen,error,2026-10-27,,,,,,,false,false,,DNS: no such host
-norge.no,,Norge.no (Digdir),991825827,stat,tls13,2026-11-11,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,DigiCert Inc,2027-03-10,true,false,,
+norge.no,,Norge.no (Digdir),991825827,stat,tls13,2026-11-11,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,DigiCert Inc,2027-03-10,true,true,,
 noril.uib.no,,Nordic Journal of Information Literacy in Higher Education,,stat,tls13,2026-11-14,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-22,true,false,,
 norsk-bergverksmuseum.no,,Norsk Bergverksmuseum Skrift,,stat,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-12,true,true,,
 npweb.npolar.no,,NORSK POLARINSTITUTT,971022264,stat,error,2026-10-27,,,,,,,false,false,,DNS: no such host
@@ -165,7 +166,6 @@ sem.menighet.no,,SEM SOKN,976990579,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS
 septentrio.uit.no,,Nordlyd,,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,ECDSA-P-256,Hellenic Academic and Research Institutions CA,2027-04-14,true,true,,
 sgp.norgov.no,,STATENS GRADERTE PLATTFORMTJENESTER,933489965,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-15,true,true,,
 sintef.no,,SINTEF,,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-28,true,false,Cloudflare,
-skm.stat.no,,SIVIL KLARERINGSMYNDIGHET,918929673,stat,pqc,2026-10-31,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,DigiCert Inc,2027-03-28,true,false,,
 skodje.kyrkjelyd.no,,SKODJE SOKN,976997301,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-01,true,false,,
 snl.no,,Vervarslinga for Nord-Norge,,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-26,true,false,,
 sola.kirken.no,,SOLA KIRKELIGE FELLESRÅD,976993691,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-18,true,false,,
@@ -182,7 +182,7 @@ sykehuset-ostfold.no,,SYKEHUSET ØSTFOLD HF,983971768,stat,pqc,2026-10-27,TLS 1.
 sykehusinnkjop.no,,SYKEHUSINNKJØP HF,916879067,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-14,true,false,Cloudflare,
 tanangermenighet.no,,TANANGER SOKN,976993683,kirke,error,2026-10-27,,,,,,,false,false,,DNS: no such host
 tasta.menighet.no,,TASTA SOKN,974789469,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-08,true,false,,
-telemarkfylke.no,,TELEMARK FYLKESKOMMUNE,929882989,fylkeskommune,legacy,2026-10-27,TLS 1.2,CurveP384,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-26,true,false,,
+telemarkfylke.no,,TELEMARK FYLKESKOMMUNE,929882989,fylkeskommune,error,2026-12-10,,,,,,,false,false,,tidsavbrudd
 telemarkmuseum.no,,"FRØKEN HENRIETTE HOMANNS LEGAT, BERG-KRAGERØ MUSEUM STI",971492406,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-21,true,true,,
 temakart.nve.no,,NVE Temakart,,stat,tls13,2026-10-30,TLS 1.3,CurveP384,TLS_CHACHA20_POLY1305_SHA256,RSA-2048,GlobalSign nv-sa,2027-04-05,true,false,,
 timekyrkja.no,,TIME SOKN,976993608,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,ECDSA-P-256,Let's Encrypt,2027-02-03,true,false,,
@@ -199,17 +199,17 @@ trondheimkunstmuseum.no,,TRONDHEIM KUNSTMUSEUM STI,979917848,kommunal-annen,tls1
 turneteatret.no,,TURNÉTEATRET I TRØNDELAG AS,994933787,kommunal-annen,tls13,2026-11-04,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-384,Let's Encrypt,2027-02-02,true,false,,
 tv.nrk.no,,NRK1,,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,ECDSA-P-256,DigiCert Inc,2027-06-17,true,true,Akamai,
 ukm.no,,UKM NORGE TRØNDELAG FKF,981656172,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-384,Let's Encrypt,2027-03-07,true,true,,
-ullensvang.kommune.no,,ULLENSVANG KOMMUNE,920500633,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+ullensvang.kommune.no,,ULLENSVANG KOMMUNE,920500633,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-06,true,true,Azure Front Door,
 ung.no,,ung.no (Bufdir),986128433,stat,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-07,true,false,,
 uso.no,,Universitetets symfoniorkester Oslo,,stat,tls13,2026-12-06,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-26,true,false,,
 utdanning.no,,Utdanning.no,,stat,tls13,2026-10-27,TLS 1.3,X25519,TLS_AES_128_GCM_SHA256,RSA-2048,ZeroSSL GmbH,2027-01-28,true,true,,
 utdanningsetaten.oslo.kommune.no,,OSLO KOMMUNE UTDANNINGSETATEN,976820037,kommunal-annen,error,2026-10-27,,,,,,,false,false,,tidsavbrudd
-valdresbrannvesen.no,,VALDRES BRANN- OG REDNINGSTJENESTE IKS,920213820,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2026-12-28,true,false,,
+valdresbrannvesen.no,,VALDRES BRANN- OG REDNINGSTJENESTE IKS,920213820,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-03-10,true,false,,
 valgresultat.no,,Valgdirektoratet,,stat,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,RSA-4096,GlobalSign nv-sa,2027-04-09,true,true,,
 vardeneset-menighet.no,,VARDENESET SOKN,985235600,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-08,true,false,,
-vava.no,,VANNASSISTANSEN I VESTRE AGDER KOMMUNALT OPPGAVEFELLESKAP (VAVA),897755912,kommunal-annen,tls13,2026-12-07,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-27,true,false,,
+vava.no,,VANNASSISTANSEN I VESTRE AGDER KOMMUNALT OPPGAVEFELLESKAP (VAVA),897755912,kommunal-annen,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-27,true,false,,
 vegarshei.kirken.no,,VEGÅRSHEI SOKN,976992164,kirke,error,2026-10-27,,,,,,,false,false,,tidsavbrudd
-vestfoldfylke.no,,VESTFOLD FYLKESKOMMUNE,929882385,fylkeskommune,legacy,2026-10-27,TLS 1.2,CurveP384,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-26,true,false,,
+vestfoldfylke.no,,VESTFOLD FYLKESKOMMUNE,929882385,fylkeskommune,error,2026-12-10,,,,,,,false,false,,tidsavbrudd
 vestfoldmuseene.no,,VESTFOLDMUSEENE IKS,993871184,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-11,true,true,Cloudflare,
 vestkontroll.no,,VEST KONTROLL KOMMUNALT OPPGÅVEFELLESSKAP,987829257,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-09,true,true,,
 vestlandfylke.no,,VESTLAND FYLKESKOMMUNE,821311632,fylkeskommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-2048,DigiCert Inc,2027-02-06,true,true,,
@@ -232,8 +232,8 @@ www.abbr.no,,ASKER OG BÆRUM BRANN OG REDNING IKS,980358380,kommunal-annen,tls13
 www.abm-utvikling.no,,ABM-utvikling,,stat,pqc,2026-12-03,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-14,true,false,Cloudflare,
 www.abvann.no,,ASKER OG BÆRUM VANNVERK IKS,974636972,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-03-05,true,true,Cloudflare,
 www.afjord.kirken.no,,ÅFJORD OG STOKSUND SOKN,976998561,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-03-02,true,true,Cloudflare,
-www.afjord.kommune.no,,ÅFJORD KOMMUNE,921875533,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
-www.ahk.no,,AURSKOG-HØLAND KOMMUNE,948164256,kommune,legacy,2026-10-27,TLS 1.2,X25519,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-03,true,false,,
+www.afjord.kommune.no,,ÅFJORD KOMMUNE,921875533,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-19,true,true,Azure Front Door,
+www.ahk.no,,AURSKOG-HØLAND KOMMUNE,948164256,kommune,error,2026-12-10,,,,,,,false,false,,tidsavbrudd
 www.aho.no,,ARKITEKTUR- OG DESIGNHØGSKOLEN I OSLO,971526378,stat,pqc,2026-11-27,TLS 1.3,X25519MLKEM768,TLS_CHACHA20_POLY1305_SHA256,ECDSA-P-256,Hellenic Academic and Research Institutions CA,2027-01-27,true,true,,
 www.ahus.no,,AKERSHUS UNIVERSITETSSYKEHUS HF,983971636,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-02-12,true,true,Cloudflare,
 www.akkreditert.no,,NORSK AKKREDITERING,986028307,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-12,true,false,Cloudflare,
@@ -244,24 +244,24 @@ www.algard.kirken.no,,ÅLGÅRD SOKN,976993624,kirke,tls13,2026-10-27,TLS 1.3,Cur
 www.alstahaug.kommune.no,,ALSTAHAUG KOMMUNE,938712441,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-12,true,false,,
 www.alta.kommune.no,,ALTA KOMMUNE,944588132,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-22,true,false,,
 www.alta.museum.no,www.altamuseum.no,VERDENSARVSENTER FOR BERGKUNST- ALTA MUSEUM IKS,990717834,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-384,Let's Encrypt,2027-03-05,true,true,,
-www.alvdal.kommune.no,,ALVDAL KOMMUNE,939984194,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
-www.amli.kommune.no,,ÅMLI KOMMUNE,864965962,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.alvdal.kommune.no,,ALVDAL KOMMUNE,939984194,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-27,true,true,Azure Front Door,
+www.amli.kommune.no,,ÅMLI KOMMUNE,864965962,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-26,true,true,Azure Front Door,
 www.amli.kyrkja.no,,ÅMLI SOKN,976992334,kirke,error,2026-10-27,,,,,,,false,false,,tidsavbrudd
 www.amot.kommune.no,,ÅMOT KOMMUNE,940152496,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-17,true,true,,
 www.andebus.menigheter.no,,HØYJORD SOKN,976990927,kirke,error,2026-10-27,,,,,,,false,false,,DNS: no such host
 www.anderdalennasjonalpark.no,,ÅNDERDALEN NASJONALPARKSTYRE,933411427,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-19,true,true,,
-www.andoy.kommune.no,,ANDØY KOMMUNE,945624809,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.andoy.kommune.no,,ANDØY KOMMUNE,945624809,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-01,true,true,Azure Front Door,
 www.ankerskogen.no,,ANKERSKOGEN SVØMMEHALL HAMAR KF,983492975,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-4096,Let's Encrypt,2027-02-21,true,true,,
 www.arbeidstilsynet.no,,ARBEIDSTILSYNET,974761211,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-03-03,true,true,Cloudflare,
-www.ardal.kommune.no,,ÅRDAL KOMMUNE,954679721,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.ardal.kommune.no,,ÅRDAL KOMMUNE,954679721,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-16,true,true,Azure Front Door,
 www.aremark.kirken.no,,AREMARK SOKN,976985753,kirke,legacy,2026-10-27,TLS 1.2,X25519,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-2048,Sectigo Limited,2027-02-09,false,false,,
 www.aremark.kommune.no,,AREMARK KOMMUNE,940875560,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-25,true,false,,
 www.arena.larvik.no,,LARVIK ARENA IKS,992910356,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-06,true,false,,
 www.arendal.kirken.no,,ARENDAL KIRKELIGE FELLESRÅD,976992148,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-16,true,false,,
-www.arendal.kommune.no,,ARENDAL KOMMUNE,940493021,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.arendal.kommune.no,,ARENDAL KOMMUNE,940493021,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-26,true,true,Azure Front Door,
 www.ariks.no,,SØRLANDET KOMMUNEREVISJON IKS,971328452,kommunal-annen,error,2026-12-08,,,,,,,false,false,,DNS: no such host
 www.arkivsentersor.no,,ARKIVSENTER SØR IKS,971531673,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-28,true,true,Cloudflare,
-www.arkivtroms.no,,INTERKOMMUNALT ARKIV TROMS IKS,989532960,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-08,true,true,,
+www.arkivtroms.no,,INTERKOMMUNALT ARKIV TROMS IKS,989532960,kommunal-annen,error,2026-12-10,,,,,,,false,false,,tidsavbrudd
 www.arran.no,,ÁRRAN JULEVSÁME GUOVDÁSJ AS,932762722,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-384,Let's Encrypt,2027-01-31,true,true,,
 www.artsobservasjoner.no,,Artsobservasjoner,,stat,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-2048,GlobalSign nv-sa,2027-01-16,true,false,,
 www.as.kommune.no,,ÅS KOMMUNE,964948798,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-08,true,false,,
@@ -272,29 +272,29 @@ www.askimmenighet.no,,ASKIM SOKN,976985893,kirke,error,2026-10-27,,,,,,,false,fa
 www.askoy.kommune.no,,ASKØY KOMMUNE,964338442,kommune,tls13,2026-12-07,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-06,true,true,,
 www.askoyhallene.no,,ASKØYHALLENE KF,987161116,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-23,true,false,,
 www.askvoll.kommune.no,,ASKVOLL KOMMUNE,964968330,kommune,pqc,2026-11-19,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-07,true,true,Azure Front Door,
-www.asnes.kommune.no,,ÅSNES KOMMUNE,964948232,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.asnes.kommune.no,,ÅSNES KOMMUNE,964948232,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-05,true,true,Azure Front Door,
 www.audnedal-kirken.no,,AUDNEDAL KYRKJELEGE FELLESRÅD,976992938,kirke,error,2026-10-27,,,,,,,false,false,,DNS: no such host
-www.aukra.kommune.no,,AUKRA KOMMUNE,964981337,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.aukra.kommune.no,,AUKRA KOMMUNE,964981337,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-18,true,true,Azure Front Door,
 www.aukrakyrkje.no,,AUKRA SOKN,976997654,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,ECDSA-P-256,Sectigo Limited,2027-04-10,false,false,,
-www.aure.kommune.no,,AURE KOMMUNE,988913898,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.aure.kommune.no,,AURE KOMMUNE,988913898,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-13,true,true,Azure Front Door,
 www.aurekyrkje.no,,STEMSHAUG SOKN,976997980,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-19,true,false,,
 www.aurland-fjellstyre.no,,AURLAND FJELLSTYRE,971363649,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-09,true,true,,
 www.aurland.kommune.no,,AURLAND KOMMUNE,964968063,kommune,tls13,2026-11-03,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-25,true,true,,
 www.austevoll.kommune.no,,AUSTEVOLL KOMMUNE,941139787,kommune,tls13,2026-11-03,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-25,true,true,,
 www.austrheim.kommune.no,,AUSTRHEIM KOMMUNE,948350823,kommune,tls13,2026-11-03,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-25,true,true,,
 www.austrheimkyrkja.no,,AUSTRHEIM SOKN,976995570,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-17,true,true,Cloudflare,
-www.averoy.kommune.no,,AVERØY KOMMUNE,962378064,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.averoy.kommune.no,,AVERØY KOMMUNE,962378064,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-05,true,true,Azure Front Door,
 www.baerum.kirken.no,,KIRKELIG FELLESRÅD I BÆRUM,976986423,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-02,true,false,,
 www.baerum.kommune.no,,BÆRUM KOMMUNE,935478715,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-03-08,true,false,Cloudflare,
 www.balsfjord.kirken.no,,MALANGEN SOKN,977001420,kirke,nohttps,2026-10-27,,,,,,,false,false,,
 www.balsfjord.kommune.no,,BALSFJORD KOMMUNE,940208580,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-26,true,true,,
 www.bamble.kirken.no,,BAMBLE OG HERRE SOKN,976991354,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-18,true,false,,
-www.bamble.kommune.no,,BAMBLE KOMMUNE,940244145,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.bamble.kommune.no,,BAMBLE KOMMUNE,940244145,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-13,true,true,Azure Front Door,
 www.banenor.no,,BANE NOR SF,917082308,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-4096,DigiCert Inc,2027-04-02,true,true,Cloudflare,
 www.banenoreiendom.no,,Bane NOR Eiendom,,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-4096,DigiCert Inc,2027-04-02,true,true,Cloudflare,
 www.bardu.kommune.no,,BARDU KOMMUNE,864993982,kommune,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-09,true,true,,
 www.bardumenighet.no,,BARDU SOKN,977001307,kirke,nohttps,2026-10-27,,,,,,,false,false,,
-www.barents.no,,BARENTSSEKRETARIATET IKS,976085817,kommunal-annen,pqc,2026-12-06,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-384,Let's Encrypt,2027-01-12,true,true,,
+www.barents.no,,BARENTSSEKRETARIATET IKS,976085817,kommunal-annen,pqc,2026-12-06,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-384,Let's Encrypt,2027-03-09,true,true,,
 www.barentshallene.no,,BARENTSHALLENE SØR-VARANGER KF,987513810,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-384,Let's Encrypt,2027-03-05,true,false,,
 www.barneombudet.no,,BARNEOMBUDET,971527765,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-384,Let's Encrypt,2027-02-02,true,true,,
 www.batsfjord.kommune.no,,BÅTSFJORD KOMMUNE,938795592,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-10,true,false,,
@@ -313,21 +313,21 @@ www.bga.oslo.kommune.no,,OSLO KOMMUNE BYDEL 2 GRUNERLØKKA,870534612,kommunal-an
 www.bgo.oslo.kommune.no,,OSLO KOMMUNE BYDEL 1 GAMLE OSLO,974778742,kommunal-annen,error,2026-10-27,,,,,,,false,false,,DNS: no such host
 www.bgr.oslo.kommune.no,,OSLO KOMMUNE BYDEL 10 GRORUD,974778866,kommunal-annen,error,2026-10-27,,,,,,,false,false,,DNS: no such host
 www.biff.no,,BERGEN INTERNASJONALE FILMFESTIVAL AS,980555704,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Amazon,2027-04-14,true,true,CloudFront,
-www.bindal.kommune.no,,BINDAL KOMMUNE,964983380,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.bindal.kommune.no,,BINDAL KOMMUNE,964983380,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-24,true,true,Azure Front Door,
 www.bioteknologiradet.no,,BIOTEKNOLOGIRÅDET,980633446,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-15,true,true,,
 www.birkenes.kirken.no,,BIRKENES KIRKELIGE FELLESRÅD,976992318,kirke,error,2026-10-27,,,,,,,false,false,,tidsavbrudd
-www.birkenes.kommune.no,,BIRKENES KOMMUNE,964965870,kommune,legacy,2026-10-27,TLS 1.2,CurveP384,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-09,true,false,,
-www.bjerkreim.kommune.no,,BJERKREIM KOMMUNE,970490361,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
-www.bjornafjorden.kommune.no,,BJØRNAFJORDEN KOMMUNE,844458312,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.birkenes.kommune.no,,BIRKENES KOMMUNE,964965870,kommune,error,2026-12-10,,,,,,,false,false,,tidsavbrudd
+www.bjerkreim.kommune.no,,BJERKREIM KOMMUNE,970490361,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-09,true,true,Azure Front Door,
+www.bjornafjorden.kommune.no,,BJØRNAFJORDEN KOMMUNE,844458312,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-25,true,true,Azure Front Door,
 www.bkr.no,,VIKEN KOMMUNEREVISJON IKS,985731098,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-27,true,false,,
 www.bns.oslo.kommune.no,,OSLO KOMMUNE BYDEL 14 NORDSTRAND,970534679,kommunal-annen,nohttps,2026-10-27,,,,,,,false,false,CloudFront,
-www.bodo.kommune.no,,BODØ KOMMUNE,972418013,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.bodo.kommune.no,,BODØ KOMMUNE,972418013,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-03,true,true,Azure Front Door,
 www.boe.kirken.no,,BØ OG MALNES SOKN,977000874,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-05,true,false,,
 www.boe.kommune.no,,BØ KOMMUNE,945452676,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-22,true,false,,
 www.bof.no,,BERGEN OG OMLAND FRILUFTSRÅD KOMMUNALT OPPGAVEFELLESSKAP,871426732,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-17,true,true,,
-www.bokn.kommune.no,,BOKN KOMMUNE,964979723,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.bokn.kommune.no,,BOKN KOMMUNE,964979723,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-01,true,true,Azure Front Door,
 www.bokyrkje.no,,BØ SOKN,976991540,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,false,,
-www.bomlo.kommune.no,,BØMLO KOMMUNE,834210622,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.bomlo.kommune.no,,BØMLO KOMMUNE,834210622,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-21,true,true,Azure Front Door,
 www.bomlo.kyrkja.no,,BREMNES SOKN,976994590,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-20,true,false,,
 www.bordgleder.no,,BORDGLEDER KINN KOMMUNE KF,986800778,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-07,true,true,,
 www.borekyrkje.no,,BORE SOKN,876993562,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-16,true,false,,
@@ -341,7 +341,7 @@ www.brannsr.no,,ROGALAND BRANN OG REDNING IKS,886884702,kommunal-annen,tls13,202
 www.bredalsholmen.no,,STIFTELSEN BREDALSHOLMEN DOKK OG FARTØYVERNSENTER,966563273,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Google Trust Services,2027-01-02,true,true,Cloudflare,
 www.bremanger.kommune.no,,BREMANGER KOMMUNE,959318166,kommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-16,true,true,,
 www.bremangerkyrkja.no,,BERLE SOKN,976996445,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-03-05,true,false,,
-www.bronnoy.kommune.no,,BRØNNØY KOMMUNE,964983291,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.bronnoy.kommune.no,,BRØNNØY KOMMUNE,964983291,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-28,true,true,Azure Front Door,
 www.brreg.no,,REGISTERENHETEN I BRØNNØYSUND,974760673,stat,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-20,true,true,,
 www.bryn-menighet.no,,BRYN SOKN,971522070,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-02,true,false,,
 www.brynekyrkja.no,,BRYNE SOKN,976993594,kirke,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-03,true,false,,
@@ -355,28 +355,28 @@ www.buskerudmuseene.no,,STIFTELSEN BUSKERUDMUSEENE,913084705,kommunal-annen,pqc,
 www.bva.oslo.kommune.no,,OSLO KOMMUNE BYDEL 7 VESTRE AKER,970145311,kommunal-annen,nohttps,2026-10-27,,,,,,,false,false,CloudFront,
 www.bvhn.no,,BARNEVERNS- OG HELSENEMNDA,995710757,stat,pqc,2026-11-19,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,GlobalSign nv-sa,2027-02-09,true,true,,
 www.byantikvaren.oslo.kommune.no,,OSLO KOMMUNE BYANTIKVAREN,976819993,kommunal-annen,nohttps,2026-10-27,,,,,,,false,false,CloudFront,
-www.bygland.kommune.no,,BYGLAND KOMMUNE,964966397,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
-www.bykle.kommune.no,,BYKLE KOMMUNE,958814968,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.bygland.kommune.no,,BYGLAND KOMMUNE,964966397,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-17,true,true,Azure Front Door,
+www.bykle.kommune.no,,BYKLE KOMMUNE,958814968,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-26,true,true,Azure Front Door,
 www.bykle.kyrkja.no,,BYKLE SOKN,976992490,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-10,true,false,,
 www.bymenigheten-sandnes.no,,BYMENIGHETEN-SANDNES,988342475,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-05,true,false,,
 www.bymiljoetaten.oslo.kommune.no,,OSLO KOMMUNE BYMILJØETATEN,996922766,kommunal-annen,error,2026-10-27,,,,,,,false,false,,tidsavbrudd
 www.bymuseet.no,,STIFTELSEN BYMUSEET I BERGEN,988212024,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,ECDSA-P-256,Let's Encrypt,2027-02-23,true,true,,
 www.carteblanche.no,,CARTE BLANCHE AS,957214479,stat,pqc,2026-11-24,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-21,true,true,,
 www.dagligvaretilsynet.no,,DAGLIGVARETILSYNET,925775908,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-24,true,true,,
-www.daiv.no,,DRIFTSASSISTANSEN I VIKEN IKS,989127241,kommunal-annen,tls13,2026-12-07,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-10,true,false,,
-www.dalanefolkemuseum.no,,DALANE FOLKEMUSEUM STI,971492430,kommunal-annen,tls13,2026-11-30,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-08,true,false,,
+www.daiv.no,,DRIFTSASSISTANSEN I VIKEN IKS,989127241,kommunal-annen,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-10,true,false,,
+www.dalanefolkemuseum.no,,DALANE FOLKEMUSEUM STI,971492430,kommunal-annen,tls13,2026-11-30,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-03-10,true,false,,
 www.datatilsynet.no,,DATATILSYNET,974761467,stat,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,DigiCert Inc,2027-03-20,true,true,,
 www.ddv.no,,DDV IKS,930654914,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-29,true,true,Azure Front Door,
 www.deksa.no,,DIREKTORATET FOR EKSPORTKONTROLL OG SANKSJONER,933024091,stat,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-23,true,true,,
 www.dfo.no,,DIREKTORATET FOR FORVALTNING OG ØKONOMISTYRING,986252932,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-02-11,true,true,Cloudflare,
 www.dgi.no,,DIGITALE GARDERMOEN KO,915498582,kommunal-annen,legacy,2026-10-27,TLS 1.2,CurveP521,TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA,RSA-2048,Sectigo Limited,2027-04-30,true,false,,
 www.dibk.no,,DIREKTORATET FOR BYGGKVALITET,974760223,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-20,true,true,Fastly,
-www.digdir.no,,DIGITALISERINGSDIREKTORATET,991825827,stat,tls13,2026-11-11,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,DigiCert Inc,2027-03-10,true,false,,
+www.digdir.no,,DIGITALISERINGSDIREKTORATET,991825827,stat,tls13,2026-11-11,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,DigiCert Inc,2027-03-10,true,true,,
 www.dio.dep.no,,DEPARTEMENTENES DIGITALISERINGSORGANISASJON (DIO),932931311,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,DigiCert Inc,2027-04-24,true,true,Azure Front Door,
 www.dirmin.no,,DIREKTORATET FOR MINERALFORVALTNING MED BERGMESTEREN FOR SVALBARD,974760282,stat,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,RSA-2048,DigiCert Inc,2027-05-19,true,true,,
 www.diskrimineringsnemnda.no,,DISKRIMINERINGSNEMNDA,988681954,stat,legacy,2026-10-27,TLS 1.2,X25519,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-2048,Sectigo Limited,2027-05-20,true,true,,
 www.distriktssenteret.no,,KOMPETANSESENTER FOR DISTRIKTSUTVIKLING,992375434,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-09,true,true,,
-www.dmp.no,,DIREKTORATET FOR MEDISINSKE PRODUKTER,974761122,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,DigiCert Inc,2026-12-18,true,false,Cloudflare,
+www.dmp.no,,DIREKTORATET FOR MEDISINSKE PRODUKTER,974761122,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-03-10,true,false,Cloudflare,
 www.dnbe.no,,STIFTELSEN DET NORSKE BLÅSEENSEMBLE ANNO 1734,985278016,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-27,true,false,Cloudflare,
 www.dns.no,,AS DEN NATIONALE SCENE,811167452,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-23,true,false,Cloudflare,
 www.domkirkenogpetri.no,,DOMKIRKEN MUSIKK AS STAVANGER,976476565,kommunal-annen,tls13,2026-12-08,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-08,true,false,,
@@ -398,7 +398,7 @@ www.dss.dep.no,,DEPARTEMENTENES SIKKERHETS- OG SERVICEORGANISASJON (DSS),9747614
 www.dvmv.no,,STIFTELSEN DEANU JA VÀRJJAT MUSEASIIDA/ TANA OG VARANGER MUSEUMSSIIDA,894316462,kommunal-annen,error,2026-10-27,,,,,,,false,false,,DNS: no such host
 www.dyroy.kommune.no,,DYRØY KOMMUNE,864994032,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-09,true,false,,
 www.dyroykirken.net,,DYRØY SOKN,977001366,kirke,error,2026-10-27,,,,,,,false,false,,DNS: no such host
-www.e-h.kommune.no,,EVJE OG HORNNES KOMMUNE,964966109,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.e-h.kommune.no,,EVJE OG HORNNES KOMMUNE,964966109,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-21,true,true,Azure Front Door,
 www.e18vestfold.no,,VEGFINANS E18 VESTFOLD AS,880012312,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-19,true,true,,
 www.eby.oslo.kommune.no,,OSLO KOMMUNE EIENDOMS- OG BYFORNYELSESETATEN,874780782,kommunal-annen,nohttps,2026-10-27,,,,,,,false,false,CloudFront,
 www.edda-kino.no,,Edda kino,,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Amazon,2027-02-12,true,true,CloudFront,
@@ -407,7 +407,7 @@ www.eidfjord.kommune.no,,EIDFJORD KOMMUNE,944227121,kommune,pqc,2026-10-27,TLS 1
 www.eidfjordkyrkje.no,,EIDFJORD SOKN,976994957,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-17,true,false,,
 www.eidsberg.kirken.no,,EIDSBERG KIRKELIGE FELLESRÅD,876985942,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-03-03,true,true,Cloudflare,
 www.eidsiva.no,,Eidsiva Energi,,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-02-08,true,true,Cloudflare,
-www.eidskog.kommune.no,,EIDSKOG KOMMUNE,964948054,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.eidskog.kommune.no,,EIDSKOG KOMMUNE,964948054,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-19,true,true,Azure Front Door,
 www.eidskogkirken.no,,EIDSKOG SOKN,976987926,kirke,error,2026-10-27,,,,,,,false,false,,DNS: server misbehaving
 www.eidsvoll.kirken.no,,FEIRING SOKN,976986903,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-03-01,true,true,Cloudflare,
 www.eidsvoll.kommune.no,,EIDSVOLL KOMMUNE,964950113,kommune,legacy,2026-10-27,TLS 1.2,CurveP521,TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA,RSA-2048,Sectigo Limited,2027-05-28,true,false,,
@@ -416,8 +416,8 @@ www.eigersund.kommune.no,,EIGERSUND KOMMUNE,944496394,kommune,pqc,2026-10-27,TLS
 www.eiker.kirken.no,,BAKKE SOKN,876990202,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-18,true,false,,
 www.eksfin.no,,Eksportfinansiering Norge,,stat,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-03-08,true,true,,
 www.elverum.kirken.no,,ELVERUM KIRKELIGE FELLESRÅD,976988108,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-05,true,false,,
-www.elverum.kommune.no,,ELVERUM KOMMUNE,952857991,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
-www.enebakk.kommune.no,,ENEBAKK KOMMUNE,964949581,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.elverum.kommune.no,,ELVERUM KOMMUNE,952857991,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-01,true,true,Azure Front Door,
+www.enebakk.kommune.no,,ENEBAKK KOMMUNE,964949581,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-07,true,true,Azure Front Door,
 www.engerdal-fjellstyre.no,,ENGERDAL FJELLSTYRE,970572872,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-18,true,true,,
 www.engerdal.kommune.no,,ENGERDAL KOMMUNE,964948976,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-17,true,true,,
 www.enova.no,,ENOVA SF,983609155,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,DigiCert Inc,2027-04-26,true,false,Azure Front Door,
@@ -425,12 +425,12 @@ www.entomologi.no,,Norwegian Journal of Entomology,,stat,pqc,2026-11-27,TLS 1.3,
 www.erikstemmen.no,,IRS MILJØ IKS,995055244,kommunal-annen,pqc,2026-11-19,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-03-01,true,true,,
 www.esval.no,,ESVAL MILJØPARK NES KF,997756215,kommunal-annen,tls13,2026-12-07,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-03-08,true,false,,
 www.etikkom.no,,De nasjonale forskningsetiske komiteene,,stat,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,GoDaddy.com,2027-04-22,false,true,,
-www.etne.kommune.no,,ETNE KOMMUNE,959435375,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.etne.kommune.no,,ETNE KOMMUNE,959435375,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-06,true,true,Azure Front Door,
 www.etne.kyrkja.no,,ETNE KYRKJELEGE FELLESRÅD,976994493,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-05,true,false,,
 www.etnedal.kommune.no,,ETNEDAL KOMMUNE,933038173,kommune,legacy,2026-12-07,TLS 1.2,X25519,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-19,true,false,,
 www.etterretningstjenesten.no,,Etterretningstjenesten,,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-18,true,true,Fastly,
 www.evenes.kommune.no,,EVENES KOMMUNE / EVENÁSSI SUOHKAN,940642140,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-23,true,true,,
-www.evje.kirken.no,,EVJE OG HORNNES SOKN,976992407,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.evje.kirken.no,,EVJE OG HORNNES SOKN,976992407,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-05,true,false,,
 www.faerder.kommune.no,,FÆRDER KOMMUNE,817263992,kommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,true,,
 www.falstadsenteret.no,,STIFTELSEN FALSTADSENTERET,982912393,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-21,true,false,,
 www.farsund.kirken.no,,FARSUND KIRKELIGE FELLESRÅD,976992717,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-06,true,false,,
@@ -442,7 +442,7 @@ www.fauskekirken.no,,FAUSKE KIRKELIGE FELLESRÅD,977000459,kirke,tls13,2026-10-2
 www.fbrt.no,,FOSEN BRANN OG REDNINGSTJENESTE IKS,997104552,kommunal-annen,tls13,2026-12-07,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-22,true,false,,
 www.fedje.kommune.no,,FEDJE KOMMUNE,944041036,kommune,tls13,2026-11-03,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-25,true,true,,
 www.ferdernasjonalpark.no,,FÆRDER NASJONALPARKSENTER IKS,916484208,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-384,Let's Encrypt,2027-01-19,true,false,,
-www.ffi.no,,FORSVARETS FORSKNINGSINSTITUTT,970963340,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-09,true,true,Fastly,
+www.ffi.no,,FORSVARETS FORSKNINGSINSTITUTT,970963340,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-03-10,true,true,Fastly,
 www.ffk.no,,FINNMARK FYLKESKOMMUNE,830090282,fylkeskommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-16,true,true,,
 www.fhf.no,,FISKERI- OG HAVBRUKSNÆRINGENS FORSKNINGSFINANSIERING AS,921995121,stat,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Sectigo Limited,2027-02-12,true,false,,
 www.fhi.no,,FOLKEHELSEINSTITUTTET,983744516,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-03-06,true,false,Cloudflare,
@@ -452,7 +452,7 @@ www.finnmarkssyskehuset.no,,FINNMARKSSYKEHUSET HF,983974880,stat,error,2026-10-2
 www.finsland.menighet.no,,FINSLAND SOKN,976992830,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-06,true,false,,
 www.fiskeridir.no,,FISKERIDIREKTORATET,971203420,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Certainly,2026-12-21,true,true,Fastly,
 www.fitjar.kommune.no,,FITJAR KOMMUNE,944073310,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-31,true,true,,
-www.fjaler.kommune.no,,FJALER KOMMUNE,864968422,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.fjaler.kommune.no,,FJALER KOMMUNE,864968422,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-23,true,true,Azure Front Door,
 www.fjellab.no,,FJELLAB DRIFT IKS,932990628,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2026-12-24,true,false,,
 www.fjellinjen.no,,FJELLINJEN AS,941856543,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-17,true,true,Cloudflare,
 www.fjellkirke.no,,AUSTAD FJELL SOKN,976989686,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-25,true,false,,
@@ -474,13 +474,13 @@ www.fmkirken.no,,FLAKSTAD SOKN,877000672,kirke,tls13,2026-10-27,TLS 1.3,CurveP38
 www.fok.no,,FRØYLAND OG ORSTAD SOKN,990402191,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-18,true,false,Cloudflare,
 www.folkehallene.no,,FOLKEHALLENE IKS,926142380,kommunal-annen,pqc,2026-12-01,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-17,true,false,,
 www.folldal-fjellstyre.no,,FOLLDAL FJELLSTYRE,975329887,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-07,true,true,,
-www.folldal.kommune.no,,FOLLDAL KOMMUNE,939885684,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.folldal.kommune.no,,FOLLDAL KOMMUNE,939885684,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-09,true,true,Azure Front Door,
 www.follobrannvesen.no,,FOLLO BRANNVESEN IKS,971011661,kommunal-annen,pqc,2026-11-19,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-23,true,true,,
 www.folloren.no,,FOLLO REN IKS,975804569,kommunal-annen,pqc,2026-12-01,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-31,true,false,,
 www.forbrukerradet.no,,FORBRUKERRÅDET,871033382,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,DigiCert Inc,2027-04-07,true,true,Azure Front Door,
 www.forbrukertilsynet.no,,FORBRUKERTILSYNET,974761335,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-03-06,true,true,,
 www.forskningsetikk.no,,DE NASJONALE FORSKNINGSETISKE KOMITEENE,999148603,stat,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,GoDaddy.com,2027-04-22,true,true,,
-www.forskningsradet.no,,NORGES FORSKNINGSRÅD,970141669,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-09,true,true,Cloudflare,
+www.forskningsradet.no,,NORGES FORSKNINGSRÅD,970141669,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-03-09,true,true,Cloudflare,
 www.forsvaret.no,,Forsvaret,,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-22,true,true,Fastly,
 www.forsvarsbygg.no,,FORSVARSBYGG,975950662,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-03-07,true,true,Fastly,
 www.forsvarshistoriskmuseum.no,,FORSVARSHISTORISK MUSEUM,833805002,stat,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-384,Let's Encrypt,2027-03-05,true,true,,
@@ -491,14 +491,14 @@ www.frammr.no,,Fram,,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_2
 www.fredrikstad.kirken.no,,FREDRIKSTAD KIRKELIGE FELLESRÅD,976985710,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-03-03,true,true,Cloudflare,
 www.fredrikstad.kommune.no,,FREDRIKSTAD KOMMUNE,940039541,kommune,legacy,2026-10-27,TLS 1.2,CurveP521,TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA,RSA-2048,Sectigo Limited,2027-04-03,true,true,,
 www.friluftsraadet.no,,SUNNMØRE FRILUFTSRÅD KOMMUNALT OPPGÅVEFELLESSKAP,971369205,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-384,Let's Encrypt,2027-03-09,true,false,,
-www.friluftsrad.no,,DALANE FRILUFTSRÅD KOMMUNALT OPPGAVEFELLESSKAP,986768017,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-10,true,false,Cloudflare,
+www.friluftsrad.no,,DALANE FRILUFTSRÅD KOMMUNALT OPPGAVEFELLESSKAP,986768017,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-03-10,true,false,Cloudflare,
 www.friskbris.info,,FRISK BRIS BAMBLE KF,996325199,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2026-12-31,true,false,,
 www.frogn.kommune.no,,FROGN KOMMUNE,963999089,kommune,tls13,2026-11-03,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-25,true,true,,
 www.froland.kirken.no,,FROLAND SOKN,976992229,kirke,nohttps,2026-10-27,,,,,,,false,false,,
-www.froland.kommune.no,,FROLAND KOMMUNE,946439045,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.froland.kommune.no,,FROLAND KOMMUNE,946439045,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-28,true,true,Azure Front Door,
 www.frolandsverk.no,,FROLANDS VERK KULTURSENTER KF,986276688,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Google Trust Services,2027-02-11,true,true,Cloudflare,
-www.frosta.kommune.no,,FROSTA KOMMUNE,944482253,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
-www.froya.kommune.no,,FRØYA KOMMUNE,964982597,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.frosta.kommune.no,,FROSTA KOMMUNE,944482253,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-08,true,true,Azure Front Door,
+www.froya.kommune.no,,FRØYA KOMMUNE,964982597,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-02,true,true,Azure Front Door,
 www.fug.no,,FORELDREUTVALGET FOR GRUNNOPPLÆRINGEN,989628011,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-27,true,false,,
 www.fylkesmannen.no,,STATSFORVALTAREN I MØRE OG ROMSDAL,974764067,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-17,true,false,Cloudflare,
 www.fyresdal.kommune.no,,FYRESDAL KOMMUNE,939772766,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-03-05,true,false,,
@@ -509,13 +509,13 @@ www.garantikassen.no,,GARANTIKASSEN FOR FISKERE,974652382,stat,tls13,2026-10-27,
 www.gardermoregionen.no,,GARDERMOREGIONEN INTERKOMMUNALT POLITISK RÅD,979720300,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-21,true,false,,
 www.gassnova.no,,GASSNOVA SF,991627626,stat,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-31,true,false,,
 www.gassror.no,,GASSROR IKS,989633902,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-23,true,true,Cloudflare,
-www.gausdal.kommune.no,,GAUSDAL KOMMUNE,961381274,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.gausdal.kommune.no,,GAUSDAL KOMMUNE,961381274,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-15,true,true,Azure Front Door,
 www.gausel-menighet.no,,GAUSEL SOKN,976993330,kirke,tls13,2026-11-13,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-08,true,false,,
 www.gbi.no,,GLÅMDAL BRANNVESEN IKS,989566369,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-24,true,false,,
 www.gbr.no,,GRENLAND BRANN OG REDNING IKS,925739251,kommunal-annen,tls13,2026-12-07,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-06,true,false,,
 www.generaladvokaten.no,,GENERALADVOKATEMBETET,971527072,stat,nohttps,2026-10-27,,,,,,,false,false,,
 www.geonorge.no,,Geonorge,,stat,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,RSA-2048,DigiCert Inc,2027-01-16,true,true,,
-www.geoparken.no,,GEA NORVEGICA GEOPARK IKS,987864257,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2026-12-31,true,true,Cloudflare,
+www.geoparken.no,,GEA NORVEGICA GEOPARK IKS,987864257,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-03-10,true,true,Cloudflare,
 www.gildeskal.kommune.no,,GILDESKÅL KOMMUNE,845901422,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-15,true,false,,
 www.gir.hm.no,,GLÅMDAL INTERKOMMUNALE RENOVASJONSSELSKAP IKS,870963882,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-08,true,false,,
 www.giske.kommune.no,,GISKE KOMMUNE,964980721,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,true,,
@@ -525,19 +525,19 @@ www.givas.no,,GIVAS IKS,989016245,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP
 www.gjemnes.kommune.no,,GJEMNES KOMMUNE,964981426,kommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-17,true,true,,
 www.gjenopptakelse.no,,KOMMISJONEN FOR GJENOPPTAKELSE AV STRAFFESAKER,985847215,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-16,true,true,,
 www.gjerdrum.kommune.no,,GJERDRUM KOMMUNE,864949762,kommune,legacy,2026-10-27,TLS 1.2,CurveP521,TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA,RSA-2048,Sectigo Limited,2027-05-28,true,false,,
-www.gjerstad.kommune.no,,GJERSTAD KOMMUNE,964964998,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.gjerstad.kommune.no,,GJERSTAD KOMMUNE,964964998,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-27,true,true,Azure Front Door,
 www.gjesdal.kirken.no,,GJESDAL SOKN,976993632,kirke,tls13,2026-11-04,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,false,,
-www.gjesdal.kommune.no,,GJESDAL KOMMUNE,964978573,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.gjesdal.kommune.no,,GJESDAL KOMMUNE,964978573,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-04,true,true,Azure Front Door,
 www.gjesdal.menigheter.no,,GJESDAL KIRKELIGE FELLESRÅD,976993659,kirke,error,2026-10-27,,,,,,,false,false,,DNS: no such host
 www.gjovik.kirken.no,,BIRI SOKN,976988663,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-03-01,true,true,Cloudflare,
-www.gjovik.kommune.no,,GJØVIK KOMMUNE,940155223,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
-www.glitre.no,,GLITREVANNVERKET IKS,971034637,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-16,true,false,,
+www.gjovik.kommune.no,,GJØVIK KOMMUNE,940155223,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-23,true,true,Azure Front Door,
+www.glitre.no,,GLITREVANNVERKET IKS,971034637,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-16,true,true,,
 www.glomdal.museum.no,,STIFTELSEN GLOMDALSMUSEET,991516956,kommunal-annen,nohttps,2026-10-27,,,,,,,false,false,,
 www.gloppen.kommune.no,,GLOPPEN KOMMUNE,964969124,kommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-16,true,true,,
 www.gloppen.kyrkja.no,,BREIM SOKN,976996682,kirke,error,2026-10-27,,,,,,,false,false,,tidsavbrudd
 www.glor.no,,RENOVASJONSSELSKAPET GLØR IKS,971041692,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-16,true,true,,
 www.gol.kommune.no,,GOL KOMMUNE,964952612,kommune,pqc,2026-10-29,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-12,true,false,Cloudflare,
-www.gol.kyrkja.no,,GOL OG HERAD SOKN,976989988,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.gol.kyrkja.no,,GOL OG HERAD SOKN,976989988,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-05,true,false,,
 www.gran.kirken.no,,BRANDBU SOKN,976989201,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-03-03,true,true,Cloudflare,
 www.gran.kommune.no,,GRAN KOMMUNE,961381541,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-03-03,true,false,,
 www.grane.kommune.no,,GRANE KOMMUNE,940643112,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,true,,
@@ -548,7 +548,7 @@ www.grenlandssamarbeidet.no,,SKIEN KOMMUNE - GRENLANDSKOMMUNENES INNKJØPSENHET 
 www.grensekom.no,,Grensekommissariatet for den norsk-russiske grense,,stat,error,2026-10-27,,,,,,,false,false,,DNS: no such host
 www.grimkirke.no,,GRIM SOKN,976992547,kirke,tls13,2026-12-07,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-20,true,false,,
 www.grimstad.kirken.no,,EIDE SOKN,976992024,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-02-28,true,true,Cloudflare,
-www.grimstad.kommune.no,,GRIMSTAD KOMMUNE,864964702,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.grimstad.kommune.no,,GRIMSTAD KOMMUNE,864964702,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-13,true,true,Azure Front Door,
 www.grodemkirke.no,,GRØDEM SOKN,988835714,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-4096,Let's Encrypt,2027-01-27,true,false,,
 www.grong.kommune.no,,GRONG KOMMUNE,940010853,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,true,,
 www.grue.kommune.no,,GRUE KOMMUNE,964948143,kommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_128_GCM_SHA256,RSA-2048,GlobalSign nv-sa,2027-03-16,true,true,,
@@ -557,12 +557,12 @@ www.gudbrandsdal-krisesenter.no,,GUDBRANDSDAL KRISESENTER INTERKOMMUNALT SELSKAP
 www.gudbrandsdalsmusea.no,,GUDBRANDSDALSMUSEA AS,993039160,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-03-07,true,true,,
 www.gulen.kommune.no,,GULEN KOMMUNE,938497524,kommune,tls13,2026-11-03,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-25,true,true,,
 www.gulen.kyrkja.no,,BREKKE SOKN,976995686,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-03-06,true,true,Cloudflare,
-www.gulsetkirke.no,,GULSET OG SKOTFOSS SOKN,876991152,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.gulsetkirke.no,,GULSET OG SKOTFOSS SOKN,876991152,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-24,true,false,,
 www.h-vekst.no,,HAUGALAND VEKST IKS,987637013,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-12,true,false,Cloudflare,
 www.ha.kommune.no,,HÅ KOMMUNE,964969590,kommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-11,true,true,,
 www.haanesmenighet.no,,HÅNES SOKN,976992571,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-19,true,false,,
 www.hadsel.kommune.no,,HADSEL KOMMUNE,958501420,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-21,true,true,,
-www.hadselmenighet.blogspot.no,,HADSEL SOKN,877000842,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Google Trust Services,2027-02-22,false,false,,
+www.hadselmenighet.blogspot.no,,HADSEL SOKN,877000842,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Google Trust Services,2027-01-26,false,false,,
 www.haegebostad.kirken.no,,EIKEN SOKN,976993039,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,false,,
 www.haegebostad.kommune.no,,HÆGEBOSTAD KOMMUNE,964963916,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-15,true,true,Azure Front Door,
 www.haf.no,,HELGELAND AVFALLSFOREDLING IKS,971140496,kommunal-annen,tls13,2026-11-30,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-20,true,true,,
@@ -571,22 +571,22 @@ www.hakyrkja.no,,HÅ KYRKJELEGE FELLESRÅD,976993543,kirke,tls13,2026-10-27,TLS 
 www.halden.kirken.no,,ASAK SOKN,976985435,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-02-28,true,true,Cloudflare,
 www.halden.kommune.no,,HALDEN KOMMUNE,959159092,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-16,true,true,,
 www.hallingdal-museum.no,,STIFTELSEN HALLINGDAL MUSEUM,970241582,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-18,true,false,,
-www.hallingdalrenovasjon.no,,HALLINGDAL RENOVASJON IKS,951608629,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2026-12-29,true,false,,
+www.hallingdalrenovasjon.no,,HALLINGDAL RENOVASJON IKS,951608629,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-03-10,true,false,,
 www.halogaland-friluftsrad.no,,MIDTRE HÅLOGALAND FRILUFTSRÅD KOMMUNALT OPPGAVEFELLESSKAP,921405030,kommunal-annen,pqc,2026-12-03,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-17,true,false,,
 www.hamar.kommune.no,,HAMAR KOMMUNE,970540008,kommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_128_GCM_SHA256,RSA-2048,GlobalSign nv-sa,2027-03-16,true,true,,
 www.hamarlufthavn.no,,"Hamar flyplass, Stafsberg",,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-24,true,false,,
-www.hamaroy.kommune.no,,HÁBMERA SUOHKAN - HAMARØY KOMMUNE,970542507,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-07,true,false,,
+www.hamaroy.kommune.no,,HÁBMERA SUOHKAN - HAMARØY KOMMUNE,970542507,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-03-10,true,false,,
 www.hamarregionen.hedmark.org,,REGIONRÅDET FOR HAMARREGIONEN,895307092,kommunal-annen,error,2026-10-27,,,,,,,false,false,,DNS: no such host
 www.har-renovasjon.no,,HÆGEBOSTAD OG ÅSERAL RENOVASJONSSELSKAP-HÅR IKS,979361475,kommunal-annen,tls13,2026-11-01,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-29,true,false,,
 www.haram.kyrkje.no,,FJØRTOFT SOKN,976997417,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-10,true,false,,
 www.hardanger.com,,HARDANGERRÅDET IKS,980045412,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-30,true,true,,
-www.hardangerogvossmuseum.no,,STIFTINGA HARDANGER OG VOSS MUSEUM,987927704,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-07,true,false,,
+www.hardangerogvossmuseum.no,,STIFTINGA HARDANGER OG VOSS MUSEUM,987927704,kommunal-annen,error,2026-12-10,,,,,,,false,false,,tidsavbrudd
 www.hareid.kommune.no,,HAREID KOMMUNE,964979278,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-17,true,true,,
 www.harmonien.no,,STIFTELSEN MUSIKKSELSKAPET HARMONIEN,976619005,stat,pqc,2026-10-29,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,DigiCert Inc,2027-06-01,true,true,,
 www.harstad.kommune.no,,HARSTAD KOMMUNE / HÁRSTTÁID SUOHKAN,972417971,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-04,true,false,,
 www.haslum-menighet.no,,HASLUM SOKN,976987594,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-02,true,false,,
 www.hasvik.kommune.no,,HASVIK KOMMUNE,964830711,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-03-03,true,false,,
-www.hattfjelldal.kirken.no,,HATTFJELLDAL SOKN,977000300,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.hattfjelldal.kirken.no,,HATTFJELLDAL SOKN,977000300,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-16,true,false,,
 www.hattfjelldal.kommune.no,,HATTFJELLDAL KOMMUNE,944716904,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,true,,
 www.haugesund.no,,HAUGESUND KOMMUNE,944073787,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-16,true,false,,
 www.havhesten.no,,HAVHESTEN KINN KOMMUNE KF,991212094,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Google Trust Services,2027-02-17,true,true,Cloudflare,
@@ -619,8 +619,8 @@ www.helsing.no,,SAUHERAD OG NES SOKN,976991575,kirke,tls13,2026-11-10,TLS 1.3,Cu
 www.hemit.no,,HEMIT HF,928033821,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-03-01,true,true,Cloudflare,
 www.hemnes.kirken.no,,BLEIKVASSLI SOKN,977000157,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-16,true,false,,
 www.hemnes.kommune.no,,HEMNES KOMMUNE,846316442,kommune,pqc,2026-11-12,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-10,true,true,Azure Front Door,
-www.hemsedal.kommune.no,,HEMSEDAL KOMMUNE,964952701,kommune,legacy,2026-10-27,TLS 1.2,CurveP384,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-04,true,false,,
-www.hemsedal.kyrkja.no,,HEMSEDAL SOKN,976989996,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.hemsedal.kommune.no,,HEMSEDAL KOMMUNE,964952701,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-09,true,false,Cloudflare,
+www.hemsedal.kyrkja.no,,HEMSEDAL SOKN,976989996,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-24,true,false,,
 www.heroy-no.kommune.no,,HERØY KOMMUNE,872417982,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-14,true,false,,
 www.heroy.kommune.no,,HERØY KOMMUNE,964978840,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-17,true,true,,
 www.hf.uio.no,,Nordic Journal of Philosophical Logic,,stat,pqc,2026-11-27,TLS 1.3,X25519MLKEM768,TLS_CHACHA20_POLY1305_SHA256,ECDSA-P-256,Hellenic Academic and Research Institutions CA,2027-02-07,true,true,,
@@ -645,15 +645,15 @@ www.hole.kommune.no,,HOLE KOMMUNE,960010833,kommune,pqc,2026-10-27,TLS 1.3,X2551
 www.hollaoghelgen.no,,HOLLA OG HELGEN SOKN,976991524,kirke,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-03-05,true,true,,
 www.holmenkirke.no,,HOLMEN SOKN,971522437,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-14,true,false,,
 www.holmestrand.kirken.no,,BOTNE SOKN,976990536,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-16,true,false,,
-www.holmestrand.kommune.no,,HOLMESTRAND KOMMUNE,917151229,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.holmestrand.kommune.no,,HOLMESTRAND KOMMUNE,917151229,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-11,true,true,Azure Front Door,
 www.holtalen.kommune.no,,HOLTÅLEN KOMMUNE,937697767,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-27,true,true,Azure Front Door,
 www.horten.kirken.no,,BORRE SOKN,976990617,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-05,true,false,,
 www.horten.kommune.no,,HORTEN KOMMUNE,964951284,kommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-11,true,true,,
 www.hortenhavn.no,,HORTEN HAVN,986497625,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,DigiCert Inc,2027-03-23,true,false,,
 www.hovag.org,,HØVÅG SOKN,976992253,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-27,true,false,,
-www.hovedredningssentralen.no,,HOVEDREDNINGSSENTRALEN,971390425,stat,pqc,2026-12-09,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-17,true,true,,
+www.hovedredningssentralen.no,,HOVEDREDNINGSSENTRALEN,971390425,stat,error,2026-12-10,,,,,,,false,false,,tidsavbrudd
 www.hovik-menighet.no,,HØVIK SOKN,976986342,kirke,tls13,2026-11-19,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-02,true,false,,
-www.hoyanger.kommune.no,,HØYANGER KOMMUNE,944439838,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.hoyanger.kommune.no,,HØYANGER KOMMUNE,944439838,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-27,true,true,Azure Front Door,
 www.hoyanger.kyrkja.no,,HØYANGER SOKN,976995805,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-03-05,true,true,Cloudflare,
 www.hoylandet.kommune.no,,HØYLANDET KOMMUNE,959220476,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-24,true,true,,
 www.hrs.no,,HÅLOGALAND RESSURSSELSKAP IKS,959019126,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-27,true,false,,
@@ -661,7 +661,7 @@ www.ht.tr.no,,HÅLOGALAND TEATER AS,920093914,kommunal-annen,pqc,2026-12-06,TLS 
 www.hurdal.kommune.no,,HURDAL KOMMUNE,939780777,kommune,legacy,2026-10-27,TLS 1.2,CurveP521,TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA,RSA-2048,Sectigo Limited,2027-05-28,true,false,,
 www.husbanken.no,,Klagenemnda for Husbanken,,stat,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Sectigo Limited,2027-01-06,true,true,,
 www.hvaler.kommune.no,,HVALER KOMMUNE,964947082,kommune,legacy,2026-10-27,TLS 1.2,CurveP521,TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA,RSA-2048,Sectigo Limited,2027-01-21,true,false,,
-www.hyllestad.kommune.no,,HYLLESTAD KOMMUNE,964967547,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.hyllestad.kommune.no,,HYLLESTAD KOMMUNE,964967547,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-01,true,true,Azure Front Door,
 www.hyllestad.kyrkja.no,,HYLLESTAD SOKN,976995791,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-05,true,false,,
 www.iata.no,,INDRE AGDER OG TELEMARK AVFALLSSELSKAP IKS,977500303,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-16,true,false,,
 www.ibestad.kommune.no,,IBESTAD KOMMUNE,959469792,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-27,true,false,,
@@ -676,53 +676,52 @@ www.ikakongsberg.no,,INTERKOMMUNALT ARKIV FOR BUSKERUD VESTFOLD OG TELEMARK IKS,
 www.ikamr.no,,INTERKOMMUNALT ARKIV FOR MØRE OG ROMSDAL IKS,982330459,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-26,true,true,,
 www.ikarogaland.no,,INTERKOMMUNALT ARKIV I ROGALAND IKS,974247488,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,GoGetSSL,2027-02-28,true,false,,
 www.ikskolen.no,,INTERKOMMUNAL MUSIKK OG KULTURSKULE FOR ÅSERAL AUDNEDAL OG HÆGEBOSTAD,987785667,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Google Trust Services,2027-02-02,true,false,,
-www.ikt-agder.no,,IKT AGDER IKS,985359385,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-16,true,true,,
+www.ikt-agder.no,,IKT AGDER IKS,985359385,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-03-09,true,true,,
 www.imarka.no,,MADLAMARK SOKN,976993349,kirke,tls13,2026-11-26,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-08,true,false,,
 www.imdi.no,,INTEGRERINGS- OG MANGFOLDSDIREKTORATET,987879696,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-02-13,true,true,Cloudflare,
 www.imr.no,,HAVFORSKNINGSINSTITUTTET,971349077,stat,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-09,true,false,,
 www.inatur.no,,ÅFJORD FJELLSTYRE,875732692,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-25,true,true,Cloudflare,
-www.inderoy.kirken.no,,MOSVIK SOKN,976999398,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.inderoy.kirken.no,,MOSVIK SOKN,976999398,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-07,true,false,,
 www.inderoy.kommune.no,,INDERØY KOMMUNE,997391853,kommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-17,true,true,,
-www.indrefosen.kommune.no,,INDRE FOSEN KOMMUNE,944305483,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.indrefosen.kommune.no,,INDRE FOSEN KOMMUNE,944305483,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-23,true,true,Azure Front Door,
 www.indreregion.no,,INDRE ØSTFOLD REGIONRÅD,989153102,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-17,true,false,,
 www.inn.no,,UNIVERSITETET I INNLANDET,918108467,stat,pqc,2026-11-27,TLS 1.3,X25519MLKEM768,TLS_CHACHA20_POLY1305_SHA256,ECDSA-P-256,Hellenic Academic and Research Institutions CA,2027-06-10,true,true,,
 www.innlandetfylke.no,,INNLANDET FYLKESKOMMUNE,920717152,fylkeskommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-16,true,true,,
-www.io.kommune.no,,INDRE ØSTFOLD KOMMUNE,920123899,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.io.kommune.no,,INDRE ØSTFOLD KOMMUNE,920123899,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-10,true,true,Azure Front Door,
 www.iobr.no,,INDRE ØSTFOLD BRANN OG REDNING IKS,816257042,kommunal-annen,pqc,2026-11-19,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-21,true,true,,
 www.iorenovasjon.no,,INDRE ØSTFOLD RENOVASJON IKS,974642239,kommunal-annen,tls13,2026-12-07,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-13,true,false,,
 www.irev.no,,INNLANDET REVISJON IKS,987769386,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-384,Let's Encrypt,2027-02-19,true,false,,
 www.iris-salten.no,,IRIS SALTEN IKS,967518190,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-11,true,false,,
 www.ishavskysten.no,,ISHAVSKYSTEN FRILUFTSRÅD KOMMUNALT OPPGAVEFELLESSKAP,993534587,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-13,true,false,,
-www.iveland.kommune.no,,IVELAND KOMMUNE,864966012,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
-www.jaermuseet.no,,STIFTINGA JÆRMUSEET,971098767,kommunal-annen,pqc,2026-12-09,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-19,true,true,,
+www.iveland.kommune.no,,IVELAND KOMMUNE,864966012,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-29,true,true,Azure Front Door,
+www.jaermuseet.no,,STIFTINGA JÆRMUSEET,971098767,kommunal-annen,error,2026-12-10,,,,,,,false,false,,tidsavbrudd
 www.jan-mayen.no,,Jan Mayensfield,,stat,error,2026-10-27,,,,,,,false,false,,DNS: no such host
-www.jar-menighet.no,,JAR SOKN,971521899,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.jar-menighet.no,,JAR SOKN,971521899,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-02,true,false,,
 www.jarenfri.no,,JÆREN FRILUFTSRÅD KOMMUNALT OPPGAVEFELLESSKAP,970920706,kommunal-annen,pqc,2026-12-03,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-07,true,false,,
 www.jarlsberg-ikt.no,,JARLSBERG IKT - KOMMUNALT OPPGAVEFELLESSKAP,919431016,kommunal-annen,tls13,2026-12-07,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-20,true,false,,
 www.jernbanedirektoratet.no,,Jernbanedirektoratet,,stat,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-12,true,true,,
-www.jessheimbadet.no,,ULLENSAKER SVØMMEHALL KF,920666817,kommunal-annen,tls13,2026-12-05,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,RSA-4096,Let's Encrypt,2027-02-28,true,false,,
+www.jessheimbadet.no,,ULLENSAKER SVØMMEHALL KF,920666817,kommunal-annen,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Amazon,2027-06-26,true,false,CloudFront,
 www.jevnaker.kommune.no,,JEVNAKER KOMMUNE,961381363,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-25,true,false,,
-www.johannes-menighet.no,,ST. JOHANNES SOKN,976993241,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.johannes-menighet.no,,ST. JOHANNES SOKN,976993241,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-08,true,false,,
 www.justervesenet.no,,JUSTERVESENET,874761192,stat,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-17,true,true,,
 www.justismuseet.no,,"STIFTELSEN JUSTISMUSEET NASJONALT MUSEUM FOR POLITI, RETTSVESEN OG KRIMINALOMSORG",982710995,stat,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-28,true,false,,
-www.k-sek.no,,K-SEKRETARIATET IKS,988064920,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-16,true,false,,
+www.k-sek.no,,K-SEKRETARIATET IKS,988064920,kommunal-annen,error,2026-12-10,,,,,,,false,false,,tidsavbrudd
 www.kafjord.kommune.no,,GAIVUONA SUOHKAN KÅFJORD KOMMUNE KAIVUONON KOMUUNI,940363586,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-28,true,false,,
 www.kampenmenighet.no,,KAMPEN SOKN,976993306,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-08,true,false,,
 www.kao.oslo.kommune.no,,OSLO KOMMUNE KOMMUNEADVOKATEN,976819942,kommunal-annen,nohttps,2026-10-27,,,,,,,false,false,CloudFront,
 www.karasjok.kommune.no,,KARASJOGA GIELDA / KARASJOK KOMMUNE,963376030,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-16,true,true,,
 www.karlsoy.kommune.no,,KARLSØY KOMMUNE,940330408,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-20,true,false,,
 www.karmoy.kommune.no,,KARMØY KOMMUNE,940791901,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-09,true,true,Azure Front Door,
-www.karmoykirken.no,,AVALDSNES SOKN,976994027,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-27,true,false,,
-www.kautokeino.kommune.no,,GUOVDAGEAINNU SUOHKAN / KAUTOKEINO KOMMUNE,945475056,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.karmoykirken.no,,AVALDSNES SOKN,976994027,kirke,error,2026-12-10,,,,,,,false,false,,tidsavbrudd
+www.kautokeino.kommune.no,,GUOVDAGEAINNU SUOHKAN / KAUTOKEINO KOMMUNE,945475056,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-24,true,true,Azure Front Door,
 www.kbr.no,,KRISTIANSANDSREGIONEN BRANN OG REDNING IKS,993470244,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-20,true,false,,
-www.kdir.no,,Klareringsdirektoratet,,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,osl-cl1-web-frontend-102.no1.essentialhosting.local,2036-05-15,false,false,,
 www.kfir.no,,KLAGENEMNDA FOR INDUSTRIELLE RETTAR,999205437,stat,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-03-07,true,false,,
 www.khm.uio.no,,Vikingskipshuset,,stat,pqc,2026-11-27,TLS 1.3,X25519MLKEM768,TLS_CHACHA20_POLY1305_SHA256,ECDSA-P-256,Hellenic Academic and Research Institutions CA,2027-02-07,true,true,,
 www.kilden.com,,KILDEN TEATER OG KONSERTHUS IKS,986471839,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2026-12-30,true,false,,
 www.kinn.kyrkja.no,,BRU SOKN,876995662,kirke,error,2026-10-27,,,,,,,false,false,,tidsavbrudd
 www.kirkaihustadvika.no,,HUSTADVIKA KIRKELIGE FELLESRÅD,922112509,kirke,nohttps,2026-10-27,,,,,,,false,false,,
-www.kirkebakken.no,,HÆGELAND SOKN,976992792,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
-www.kirken-askoy.no,,ASK SOKN,976995228,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.kirkebakken.no,,HÆGELAND SOKN,976992792,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-24,true,false,,
+www.kirken-askoy.no,,ASK SOKN,976995228,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-02,true,false,,
 www.kirken-hamar.no,,HAMAR KIRKELIGE FELLESRÅD,976987683,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-18,true,false,,
 www.kirken-hurum.no,,HURUM KIRKELIGE FELLESRÅD,976990358,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-16,true,true,Cloudflare,
 www.kirken-ringsaker.no,,BRUMUNDDAL/VELDRE SOKN,976987748,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,false,,
@@ -742,13 +741,13 @@ www.kirken.tromso.no,,ELVERHØY SOKN,977001099,kirke,tls13,2026-10-27,TLS 1.3,Cu
 www.kirkeniland.no,,SKUTE SOKN,976989260,kirke,error,2026-10-27,,,,,,,false,false,,DNS: no such host
 www.kirkenines.no,,AULI SOKN,989375008,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-05,true,false,,
 www.kirkenisondreland.no,,SØNDRE LAND KIRKELIGE FELLESRÅD,976989287,kirke,error,2026-10-27,,,,,,,false,false,,DNS: no such host
-www.kirkerull.no,,ULLENSAKER KIRKELIGE FELLESRÅD,976986792,kirke,pqc,2026-12-09,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-04,true,false,,
+www.kirkerull.no,,ULLENSAKER KIRKELIGE FELLESRÅD,976986792,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-04,true,false,,
 www.kirketorget.no,,FARSUND SOKN,976992679,kirke,tls13,2026-12-04,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-04,true,false,,
 www.kisif.no,,KRISE- OG INCESTSENTERET I FOLLO IKS,979211902,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-17,true,true,,
-www.kk-utvalget.no,,Kontrollutvalget for kommunikasjonskontroll,,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-31,true,true,Cloudflare,
+www.kk-utvalget.no,,Kontrollutvalget for kommunikasjonskontroll,,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-384,Let's Encrypt,2027-03-10,true,true,Cloudflare,
 www.kkekf.no,,KONGSBERG KOMMUNALE EIENDOM KF,976662156,kommunal-annen,tls13,2026-11-03,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-25,true,true,,
 www.klagenemndssekretariatet.no,,Klagenemndssekretariatet,,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-02-04,true,true,Cloudflare,
-www.klepp.kirken.no,,KLEPP KYRKJELEGE FELLESRÅD,976993586,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.klepp.kirken.no,,KLEPP KYRKJELEGE FELLESRÅD,976993586,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-16,true,false,,
 www.klepp.kommune.no,,KLEPP KOMMUNE,864969682,kommune,tls13,2026-11-03,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-25,true,true,,
 www.klif.no,,Klima- og forurensningsdirektoratet,,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-31,true,false,,
 www.knmnarvik.no,,KNM «Narvik»,,stat,tls13,2026-12-07,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2026-12-13,true,false,,
@@ -766,7 +765,7 @@ www.kongsvinger.kommune.no,,KONGSVINGER KOMMUNE,944117784,kommune,tls13,2026-10-
 www.kongsvingerregionen.no,,KONGSVINGERREGIONEN INTERKOMMUNALT POLITISK RÅD,995192691,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-10,true,false,,
 www.konkurransetilsynet.no,,KONKURRANSETILSYNET,974761246,stat,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,ECDSA-P-256,Let's Encrypt,2027-02-08,true,true,,
 www.konnerudkirke.no,,KONNERUD SOKN,976989651,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-07,true,false,,
-www.konsek-ost.no,,KONTROLLUTVALGSSEKRETARIAT ØST IKS,989541471,kommunal-annen,tls13,2026-12-09,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,ECDSA-P-384,Let's Encrypt,2027-02-05,true,false,,
+www.konsek-ost.no,,KONTROLLUTVALGSSEKRETARIAT ØST IKS,989541471,kommunal-annen,error,2026-12-10,,,,,,,false,false,,tidsavbrudd
 www.konsek.no,,KONSEK TRØNDELAG IKS,988799475,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-07,true,false,,
 www.kontrollutv.no,,ROGALAND KONTROLLUTVALGSSEKRETARIAT IKS,932264145,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-03-07,true,true,,
 www.kontrollutvalgene.no,,HAUGALAND KONTROLLUTVALGSSEKRETARIAT IKS,987635460,kommunal-annen,tls13,2026-11-16,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-07,true,false,,
@@ -779,8 +778,8 @@ www.kriminalomsorgen.no,,Kriminalomsorgen,,stat,pqc,2026-10-27,TLS 1.3,X25519MLK
 www.krisesenteret-nt.no,,NORD-TRØNDELAG KRISESENTER IKS,913304845,kommunal-annen,pqc,2026-11-24,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-06,true,true,,
 www.krisesenteretitelemark.no,,SKIEN KOMMUNE - KRISESENTERET I TELEMARK,982053242,kommunal-annen,tls13,2026-10-27,TLS 1.3,X25519,TLS_AES_128_GCM_SHA256,RSA-2048,DigiCert Inc,2027-05-11,true,false,,
 www.krisesenteretmolde.no,,KRISESENTERET FOR MOLDE OG OMEGN IKS,992209410,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-4096,Let's Encrypt,2027-02-13,true,false,,
-www.kristiansand.kirken.no,,KRISTIANSAND KIRKELIG FELLESRÅD,876992612,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
-www.kristiansund.kommune.no,,KRISTIANSUND KOMMUNE,991891919,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.kristiansand.kirken.no,,KRISTIANSAND KIRKELIG FELLESRÅD,876992612,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-14,true,false,,
+www.kristiansund.kommune.no,,KRISTIANSUND KOMMUNE,991891919,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-09,true,true,Azure Front Door,
 www.krodsherad.kommune.no,,KRØDSHERAD KOMMUNE,964962855,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,true,,
 www.krus.no,,HØGSKOLEN FOR KRIMINALOMSORG (HKO),938264457,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-16,true,false,,
 www.krv.oslo.kommune.no,,OSLO KOMMUNE KOMMUNEREVISJONEN,976819861,kommunal-annen,nohttps,2026-10-27,,,,,,,false,false,CloudFront,
@@ -799,17 +798,17 @@ www.kvam.no,,KVAM HERAD,944233199,kommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS
 www.kvanangen.kommune.no,,KVÆNANGEN KOMMUNE,940331102,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-26,true,false,,
 www.kvanangenmenighet.no,,KVÆNANGEN SOKN,977001528,kirke,tls13,2026-11-19,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-07,true,false,,
 www.kvenkultur.no,,HALTI KVENKULTURSENTER IKS,994649094,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-20,true,false,,
-www.kvinesdal.kirken.no,,FEDA SOKN,976993071,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.kvinesdal.kirken.no,,FEDA SOKN,976993071,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-18,true,false,,
 www.kvinesdal.kommune.no,,KVINESDAL KOMMUNE,964964076,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-13,true,true,Azure Front Door,
 www.kvinnemuseet.no,,STIFTELSEN KVINNEMUSEET - KONGSVINGER MUSEUM,989538446,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-19,true,true,,
 www.kvinnherad.kommune.no,,KVINNHERAD KOMMUNE,964967636,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-26,true,false,,
-www.kvinnherad.kyrkja.no,,FJELBERG OG EID SOKN,976994728,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.kvinnherad.kyrkja.no,,FJELBERG OG EID SOKN,976994728,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-18,true,false,,
 www.kviteseid.kommune.no,,KVITESEID KOMMUNE,964963827,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-27,true,false,,
 www.kvitsoy.kommune.no,,KVITSØY KOMMUNE,964979634,kommune,tls13,2026-12-04,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-03-03,true,true,,
 www.kyrkja,,BJORDAL OG ORTNEVIK SOKN,976995821,kirke,error,2026-10-27,,,,,,,false,false,,DNS: no such host
 www.kyrkja-stord.no,,NYSÆTER SOKN,879677572,kirke,error,2026-10-27,,,,,,,false,false,,DNS: no such host
 www.kyrkja.no,,BRUFLAT SOKN,976989406,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-02-20,true,true,Cloudflare,
-www.kyrkja.tokke.no,,"EIDSBORG, MO OG SKAFSÅ SOKN",976991893,kirke,nohttps,2026-12-09,,,,,,,false,false,,
+www.kyrkja.tokke.no,,"EIDSBORG, MO OG SKAFSÅ SOKN",976991893,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-06,true,false,,
 www.kyrkjastord.no,,STORD KYRKJELEGE FELLESRÅD,976994655,kirke,tls13,2026-11-19,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,false,,
 www.kystensarv.no,,MUSEET KYSTENS ARV STI,971380128,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-19,true,true,,
 www.kystmuseene.no,,MUSEENE FOR KYSTKULTUR OG GJENREISING I FINNMARK IKS,989166670,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-02,true,true,,
@@ -825,33 +824,33 @@ www.lavangen.kommune.no,,LAVANGEN KOMMUNE LOABÁGA SUOHKAN,959469881,kommune,pqc
 www.lebesby.kommune.no,,LEBESBY KOMMUNE,940400392,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-14,true,false,,
 www.legevaktsysikl.no,,SUNNFJORD OG YTRE SOGN INTERKOMMUNALE LEGEVAKTSAMARBEID IKS,994019678,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,ECDSA-P-384,Let's Encrypt,2027-02-17,true,false,,
 www.leirfjord.kommune.no,,LEIRFJORD KOMMUNE,945034572,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-03-06,true,false,,
-www.leka.kommune.no,,LEKA KOMMUNE,944484574,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
-www.lenvik.kirken.no,,LENVIK SOKN,977001404,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.leka.kommune.no,,LEKA KOMMUNE,944484574,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-01,true,true,Azure Front Door,
+www.lenvik.kirken.no,,LENVIK SOKN,977001404,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-05,true,false,,
 www.lesja-fjellstyre.no,,LESJA FJELLSTYRE,969362058,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-03,true,true,,
-www.lesja.kommune.no,,LESJA KOMMUNE,964949204,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.lesja.kommune.no,,LESJA KOMMUNE,964949204,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-15,true,true,Azure Front Door,
 www.levanger.kommune.no,,LEVANGER KOMMUNE,938587051,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-17,true,true,,
 www.levangerarena.no,,LEVANGER ARENA KF,996380378,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-03-02,true,false,,
 www.libir.no,,LILLESAND OG BIRKENES INTERKOMMUNALE RENOVASJONSSELSKAP LIBIR IKS,870934432,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-11,true,true,Fastly,
 www.lier.kommune.no,,LIER KOMMUNE,857566122,kommune,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-4096,GlobalSign nv-sa,2027-02-10,true,false,,
 www.lierne.kommune.no,,LIERNE KOMMUNE,972417963,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-01,false,true,,
-www.lillehammer.kommune.no,,LILLEHAMMER KOMMUNE,945578564,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.lillehammer.kommune.no,,LILLEHAMMER KOMMUNE,945578564,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-15,true,true,Azure Front Door,
 www.lillehammerartmuseum.com,,STIFTELSEN LILLEHAMMER KUNSTMUSEUM,970982248,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2026-12-27,true,false,,
-www.lillesand.kirken.no,,LILLESAND KIRKELIGE FELLESRÅD,976992288,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.lillesand.kirken.no,,LILLESAND KIRKELIGE FELLESRÅD,976992288,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-05,true,false,,
 www.lillesand.kommune.no,,LILLESAND KOMMUNE,964965404,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-03-02,true,false,,
-www.lillestrom.kommune.no,,LILLESTRØM KOMMUNE,820710592,kommune,tls13,2026-11-23,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-2048,Sectigo Limited,2027-03-16,true,true,,
+www.lillestrom.kommune.no,,LILLESTRØM KOMMUNE,820710592,kommune,tls13,2026-11-23,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Sectigo Limited,2027-03-16,true,true,,
 www.lindas.kyrkja.no,,MYKING SOKN,976995511,kirke,error,2026-10-27,,,,,,,false,false,,tidsavbrudd
 www.lindesnes.kirken.no,,LINDESNES SOKN,976992970,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-02-28,true,true,Cloudflare,
 www.lindesnes.kommune.no,,LINDESNES KOMMUNE,921060440,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-07,true,true,Azure Front Door,
 www.listamenighet.no,,LISTA SOKN,976992709,kirke,tls13,2026-12-06,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-06,true,false,,
-www.listerfriluft.no,,LISTER FRILUFTSRÅD KOMMUNALT OPPGAVEFELLESSKAP,990333394,kommunal-annen,nohttps,2026-10-27,,,,,,,false,false,,
+www.listerfriluft.no,,LISTER FRILUFTSRÅD KOMMUNALT OPPGAVEFELLESSKAP,990333394,kommunal-annen,error,2026-12-10,,,,,,,false,false,,tidsavbrudd
 www.lodingen.kommune.no,,LØDINGEN KOMMUNE,945468661,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-16,true,true,,
 www.lofotakvariet.no,,SKREI EIENDOM AS,947790870,kommunal-annen,pqc,2026-11-04,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-02,true,false,,
 www.lofotenfriluft.no,,"LOFOTEN FRILUFTSRÅD, KOMMUNALT OPPGAVEFELLESSKAP",919682744,kommunal-annen,pqc,2026-12-03,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-01,true,false,,
 www.lofotenkulturhus.no,,LOFOTEN KULTURHUS KF,991513191,kommunal-annen,pqc,2026-12-01,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-11,true,false,,
-www.lofotkatedralen.no,,GIMSØY OG STRAUMAN SOKN,977000793,kirke,tls13,2026-12-07,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-09,true,false,,
+www.lofotkatedralen.no,,GIMSØY OG STRAUMAN SOKN,977000793,kirke,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-03-10,true,false,,
 www.lokalstyre.no,,LONGYEARBYEN LOKALSTYRE,984047851,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-15,true,false,,
 www.lom-fjellstyre.so,,LOM FJELLSTYRE (FJELLKASSA),970540342,stat,error,2026-10-27,,,,,,,false,false,,DNS: no such host
-www.lom.kommune.no,,LOM KOMMUNE,959377677,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.lom.kommune.no,,LOM KOMMUNE,959377677,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-15,true,true,Azure Front Door,
 www.lommedalen-menighet.no,,LOMMEDALEN SOKN,971446129,kirke,tls13,2026-12-08,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-02,true,false,,
 www.loppa.kommune.no,,LOPPA KOMMUNE,963063237,kommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-17,true,true,,
 www.lorenskog.kommune.no,,LØRENSKOG KOMMUNE,842566142,kommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,true,,
@@ -860,20 +859,20 @@ www.lottstift.no,,LOTTERI-  OG STIFTELSESTILSYNET,982391490,stat,tls13,2026-10-2
 www.luftambulanse.no,,LUFTAMBULANSETJENESTEN HF,818711832,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-16,true,true,Cloudflare,
 www.luftfart.museum.no,,NORSK LUFTFARTSMUSEUM STI,975693368,stat,pqc,2026-11-14,TLS 1.3,X25519MLKEM768,TLS_CHACHA20_POLY1305_SHA256,RSA-2048,Let's Encrypt,2027-02-21,false,false,,
 www.luftfartstilsynet.no,,LUFTFARTSTILSYNET,981105516,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-10,true,true,Cloudflare,
-www.lund.kirken.no,,HESKESTAD SOKN,976993470,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.lund.kirken.no,,HESKESTAD SOKN,976993470,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,false,,
 www.lund.kommune.no,,LUND KOMMUNE,964966486,kommune,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-02,true,true,,
 www.lundekirken.no,,LUNDE OG FLÅBYGD SOKN,976991494,kirke,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-03-02,true,true,,
 www.lundmenighet.no,,LUND SOKN,976992563,kirke,tls13,2026-12-07,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-24,true,false,,
 www.lunner.kommune.no,,LUNNER KOMMUNE,961381452,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-15,true,false,,
 www.lurakirke.no,,LURA SOKN,976993187,kirke,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-09,true,false,,
-www.luroy.kirken.no,,ALDERSUND SOKN,977000246,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.luroy.kirken.no,,ALDERSUND SOKN,977000246,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-12,true,false,,
 www.luroy.kommune.no,,LURØY KOMMUNE,940667852,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,true,,
-www.luster.kommune.no,,LUSTER KOMMUNE,964968241,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
-www.luster.kyrkja.no,,DALE SOKN,976996194,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.luster.kommune.no,,LUSTER KOMMUNE,964968241,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-07,true,true,Azure Front Door,
+www.luster.kyrkja.no,,DALE SOKN,976996194,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-18,true,false,,
 www.lustrabadet.no,,LUSTRABADET KF,997392388,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-07,true,true,,
 www.lybskole.no,,Longyearbyen skole,,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,GoDaddy.com,2027-04-28,false,false,,
-www.lyngdal.kirken.no,,AUSTAD SOKN,976992997,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
-www.lyngdal.kommune.no,,LYNGDAL KOMMUNE,922421498,kommune,legacy,2026-10-27,TLS 1.2,X25519,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-03,true,false,,
+www.lyngdal.kirken.no,,AUSTAD SOKN,976992997,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,false,,
+www.lyngdal.kommune.no,,LYNGDAL KOMMUNE,922421498,kommune,error,2026-12-10,,,,,,,false,false,,tidsavbrudd
 www.lyngen.kirken.no,,LYNGEN SOKN,977001471,kirke,tls13,2026-11-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-07,true,false,,
 www.lyngen.kommune.no,,LYNGEN KOMMUNE IVGU SUOHKAN YYKEÄN KUNTA,840014932,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-27,true,true,,
 www.maihaugen.no,,STIFTELSEN LILLEHAMMER MUSEUM,955378024,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-03-03,true,false,,
@@ -889,9 +888,9 @@ www.mattilsynet.no,,MATTILSYNET,985399077,stat,pqc,2026-10-27,TLS 1.3,X25519MLKE
 www.matvaretabellen.no,,Matvaretabellen,,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Google Trust Services,2027-01-24,true,false,,
 www.medietilsynet.no,,MEDIETILSYNET,974760886,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-02-16,true,true,Cloudflare,
 www.melhus.kommune.no,,MELHUS KOMMUNE,938726027,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-03-03,true,false,,
-www.meloy.kirken.no,,FORE OG MELØY SOKN,977000327,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.meloy.kirken.no,,FORE OG MELØY SOKN,977000327,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-06,true,false,,
 www.meloy.kommune.no,,MELØY KOMMUNE,970189866,kommune,legacy,2026-10-27,TLS 1.2,CurveP384,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-14,true,false,,
-www.meraker.kommune.no,,MERÅKER KOMMUNE,835231712,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.meraker.kommune.no,,MERÅKER KOMMUNE,835231712,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-08,true,true,Azure Front Door,
 www.mesterbrev.no,,MESTERBREVNEMNDA,982786495,stat,tls13,2026-11-30,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-02,true,false,,
 www.mgk.no,,MIDTRE GAULDAL KOMMUNE,970187715,kommune,legacy,2026-10-27,TLS 1.2,X25519,TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-21,true,true,,
 www.mgr.no,,MIDT-GUDBRANDSDAL RENOVASJON IKS,932584514,kommunal-annen,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,true,,
@@ -909,14 +908,14 @@ www.mn.uio.no,,Centre for Space Sensors and Systems,,stat,pqc,2026-11-27,TLS 1.3
 www.modalen.kommune.no,,MODALEN KOMMUNE,964969302,kommune,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-25,true,true,,
 www.modum.kommune.no,,MODUM KOMMUNE,970491589,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-07,true,false,,
 www.moland.menighet.no,,MOLAND SOKN,919214996,kirke,tls13,2026-11-26,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-16,true,false,,
-www.molde.kirken.no,,BOLSØY SOKN,876996812,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
-www.molde.kommune.no,,MOLDE KOMMUNE,921221967,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.molde.kirken.no,,BOLSØY SOKN,876996812,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-06,true,false,,
+www.molde.kommune.no,,MOLDE KOMMUNE,921221967,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-09,true,true,Azure Front Door,
 www.mon.no,,MOSJØEN OG OMEGN NÆRINGSSELSKAP KF,990742847,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-25,true,false,,
 www.moskenes.kommune.no,,MOSKENES KOMMUNE,945962151,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-15,true,false,,
 www.moss.kommune.no,,MOSS KOMMUNE,920817521,kommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,true,,
-www.movar.no,,MOVAR IKS,959272204,kommunal-annen,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.movar.no,,MOVAR IKS,959272204,kommunal-annen,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-08,true,true,Azure Front Door,
 www.mpk.no,,MARITIM PENSJONSKASSE,940415683,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-29,true,false,Cloudflare,
-www.mrfylke.no,,MØRE OG ROMSDAL FYLKESKOMMUNE,944183779,fylkeskommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-4096,DigiCert Inc,2026-12-09,true,true,,
+www.mrfylke.no,,MØRE OG ROMSDAL FYLKESKOMMUNE,944183779,fylkeskommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-4096,"DigiCert, Inc.",2027-06-23,true,true,,
 www.mrhv.no,,MILJØRETTET HELSEVERN IKS,976112555,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2024-06-20,false,false,,
 www.mrrevisjon.no,,MØRE OG ROMSDAL REVISJON SA,923746552,kommunal-annen,pqc,2026-11-19,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2026-12-30,false,true,,
 www.mtmu.no,,STIFTELSEN MIDT-TROMS MUSEUM,880782622,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-04,true,false,,
@@ -933,7 +932,7 @@ www.namsskogan.kommune.no,,NAMSSKOGAN KOMMUNE,864982212,kommune,legacy,2026-10-2
 www.nannestad.kommune.no,,NANNESTAD KOMMUNE,964950202,kommune,legacy,2026-10-27,TLS 1.2,CurveP521,TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA,RSA-2048,Sectigo Limited,2027-05-28,true,false,,
 www.naringsetaten.oslo.kommune.no,,OSLO KOMMUNE NÆRINGSETATEN,979594887,kommunal-annen,nohttps,2026-10-27,,,,,,,false,false,CloudFront,
 www.naroy.kirken.no,,LEKA SOKN,976999746,kirke,error,2026-10-27,,,,,,,false,false,,tidsavbrudd
-www.naroysund.kommune.no,,NÆRØYSUND KOMMUNE,921785410,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.naroysund.kommune.no,,NÆRØYSUND KOMMUNE,921785410,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-07,true,true,Azure Front Door,
 www.narvik.kirken.no,,ANKENES SOKN,976999827,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-03-04,true,true,Cloudflare,
 www.narvik.kommune.no,,NARVIK KOMMUNE,959469059,kommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-17,true,true,,
 www.narvikvann.no,,NARVIK VANN KF,986377395,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2026-12-22,true,false,,
@@ -945,11 +944,11 @@ www.nationaltheatret.no,,NATIONALTHEATRET AS,914531365,stat,pqc,2026-10-27,TLS 1
 www.naturindeks.no,,Naturindeks for Norge,,stat,legacy,2026-10-27,TLS 1.2,X25519,TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384,ECDSA-P-256,Hellenic Academic and Research Institutions CA,2027-06-24,true,false,,
 www.nav.no,,ARBEIDS- OG VELFERDSETATEN,889640782,stat,pqc,2026-11-16,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Sectigo Limited,2027-02-24,true,true,,
 www.nb.no,,NASJONALBIBLIOTEKET,976029100,stat,legacy,2026-10-27,TLS 1.2,X25519,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-2048,Hellenic Academic and Research Institutions CA,2027-04-12,true,true,,
-www.nedreeikerkirken.no,,NEDRE EIKER SOKN,974762331,kirke,pqc,2026-12-09,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-02,true,false,,
+www.nedreeikerkirken.no,,NEDRE EIKER SOKN,974762331,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-02,true,false,,
 www.nensetkirke.no,,GIMSØY OG NENSET SOKN,976991249,kirke,error,2026-11-18,,,,,,,false,false,,DNS: no such host
 www.nes.kommune.no,,NES KOMMUNE,938679088,kommune,legacy,2026-10-27,TLS 1.2,CurveP521,TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA,RSA-2048,DigiCert Inc,2027-01-14,true,false,,
 www.nesbyen.kommune.no,,NESBYEN KOMMUNE,964951640,kommune,pqc,2026-12-03,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-09,true,false,Cloudflare,
-www.neskirke.no,,NESBYEN SOKN,976989961,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.neskirke.no,,NESBYEN SOKN,976989961,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-24,true,false,,
 www.nesna.kommune.no,,NESNA KOMMUNE,939600515,kommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-17,true,true,,
 www.nesodden.kirken.no,,GJØFJELL SOKN,876986272,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-03-04,true,true,Cloudflare,
 www.nesodden.kommune.no,,NESODDEN KOMMUNE,944383565,kommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-22,true,true,,
@@ -969,7 +968,7 @@ www.nidarosdomen.no,,NIDAROS DOMKIRKES RESTAURERINGSARBEIDER,938966397,stat,pqc,
 www.nidsenter.no,,NASJONALT ID-SENTER,996879828,stat,pqc,2026-10-31,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,"GoDaddy.com, Inc.",2027-03-18,true,true,,
 www.nih.no,,NORGES IDRETTSHØGSKOLE,971526033,stat,pqc,2026-11-27,TLS 1.3,X25519MLKEM768,TLS_CHACHA20_POLY1305_SHA256,ECDSA-P-256,"DigiCert, Inc.",2027-06-03,true,true,,
 www.nissedal.kommune.no,,NISSEDAL KOMMUNE,964964343,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-03-07,true,false,,
-www.nittedal.kirken.no,,HAKADAL SOKN,976986733,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.nittedal.kirken.no,,HAKADAL SOKN,976986733,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-18,true,false,,
 www.nittedal.kommune.no,,NITTEDAL KOMMUNE,971643870,kommune,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-31,true,true,,
 www.nkom.no,,NASJONAL KOMMUNIKASJONSMYNDIGHET,974446871,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,DigiCert Inc,2027-04-21,true,false,Azure Front Door,
 www.nkvts.no,,Nasjonalt kunnskapssenter om vold og traumatisk stress,,stat,tls13,2026-12-03,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-30,true,true,,
@@ -982,12 +981,12 @@ www.nome.kirken.no,,NOME KYRKJELEGE FELLESRÅD,976991532,kirke,error,2026-10-27,
 www.nome.kommune.no,,NOME KOMMUNE,964963371,kommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-16,true,true,,
 www.nomil.no,,NORDFJORD MILJØVERK IKS,977549833,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-4096,Let's Encrypt,2027-02-22,true,true,,
 www.norad.no,,DIREKTORATET FOR UTVIKLINGSSAMARBEID (NORAD),971277882,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-19,true,true,Cloudflare,
-www.norbr.no,,NORDMØRE OG ROMSDAL BRANN OG REDNING IKS,823730012,kommunal-annen,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.norbr.no,,NORDMØRE OG ROMSDAL BRANN OG REDNING IKS,823730012,kommunal-annen,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-19,true,true,Azure Front Door,
 www.norceresearch.no,,NORCE Research AS,,stat,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-03-06,true,true,,
 www.nord-aurdal.kommune.no,,NORD-AURDAL KOMMUNE,961381908,kommune,legacy,2026-12-07,TLS 1.2,X25519,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-27,true,false,,
 www.nord-fron.kirken.no,,KVAM SOKN,976988868,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-03-02,true,true,Cloudflare,
 www.nord-fron.kommune.no,,NORD-FRON KOMMUNE,839893132,kommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-16,true,true,,
-www.nord-gudbrandsdal.no,,SEKRETARIATET FOR KONTROLLUTVALA I NORD-GUDBRANDSDAL - KOMMUNALT OPPGÅVEFELLESKAP,987607408,kommunal-annen,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.nord-gudbrandsdal.no,,SEKRETARIATET FOR KONTROLLUTVALA I NORD-GUDBRANDSDAL - KOMMUNALT OPPGÅVEFELLESKAP,987607408,kommunal-annen,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-15,true,true,Azure Front Door,
 www.nord-odal.kommune.no,,NORD-ODAL KOMMUNE,964950768,kommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_128_GCM_SHA256,RSA-2048,GlobalSign nv-sa,2027-03-16,true,true,,
 www.nord-osterdal.no,,INTERKOMMUNALT POLITISK RÅD FOR NORD-ØSTERDAL,928617971,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-11,true,true,,
 www.nord.no,,NORD UNIVERSITET,970940243,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-09,true,true,Cloudflare,
@@ -997,14 +996,14 @@ www.nordkapp.kommune.no,,NORDKAPP KOMMUNE,938469415,kommune,pqc,2026-10-27,TLS 1
 www.nordkappbompengeselskap.no,,Nordkapptunnelen,,stat,error,2026-10-27,,,,,,,false,false,,DNS: no such host
 www.nordlandssykehuset.no,,NORDLANDSSYKEHUSET HF,983974910,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-03-06,true,true,Cloudflare,
 www.nordmore.museum.no,,STIFTELSEN KRISTIANSUND MUSEUM,985907293,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-26,true,false,,
-www.nordmorekrisesenter.no,,NORDMØRE KRISESENTER IKS,899163222,kommunal-annen,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.nordmorekrisesenter.no,,NORDMØRE KRISESENTER IKS,899163222,kommunal-annen,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-09,true,true,Azure Front Door,
 www.nordosterdalsmuseet.no,,NORDØSTERDALSMUSEET STI,971445726,kommunal-annen,nohttps,2026-10-27,,,,,,,false,false,,
 www.nordre-land.kommune.no,,NORDRE LAND KOMMUNE,861381722,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-09,true,false,,
-www.nordrefollo.kommune.no,,NORDRE FOLLO KOMMUNE,922092648,kommune,legacy,2026-10-27,TLS 1.2,X25519,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-03,true,false,,
+www.nordrefollo.kommune.no,,NORDRE FOLLO KOMMUNE,922092648,kommune,error,2026-12-10,,,,,,,false,false,,tidsavbrudd
 www.nordreisa.kommune.no,,NORDREISA KOMMUNE,943350833,kommune,pqc,2026-12-06,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-04,true,true,,
-www.nordreisasokn.no,,NORDREISA SOKN,877001512,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.nordreisasokn.no,,NORDREISA SOKN,877001512,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-26,true,false,,
 www.nore-og-uvdal.kommune.no,,NORE OG UVDAL KOMMUNE,964950946,kommune,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-25,true,true,,
-www.nore.kirken.no,,NORE OG UVDAL KIRKELIGE FELLESRÅD,976990463,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.nore.kirken.no,,NORE OG UVDAL KIRKELIGE FELLESRÅD,976990463,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-06,true,false,,
 www.norec.no,,NORSK SENTER FOR UTVEKSLINGSSAMARBEID (NOREC),981965132,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-17,true,true,,
 www.norfund.no,,Norfund,,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-17,true,true,Cloudflare,
 www.norges-bank.no,,Norges Bank,,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-18,true,true,Cloudflare,
@@ -1045,7 +1044,7 @@ www.oksnes.kommune.no,,ØKSNES KOMMUNE,845152012,kommune,legacy,2026-10-27,TLS 1
 www.olen.kommune.no,,ØLEN OG BJOA SOKN,976994507,kirke,error,2026-10-27,,,,,,,false,false,,DNS: no such host
 www.ombudet.no,,OSLO KOMMUNE PASIENT- OG BRUKEROMBUDET I OSLO OG AKERSHUS SOSIAL OG ELDREOMBUDET I OSLO,984372140,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-384,Let's Encrypt,2027-01-22,true,false,,
 www.operaen.no,,DEN NORSKE OPERA & BALLETT AS,920201598,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-02-06,true,true,Cloudflare,
-www.oppdal.kommune.no,,OPPDAL KOMMUNE,964983003,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.oppdal.kommune.no,,OPPDAL KOMMUNE,964983003,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-13,true,true,Azure Front Door,
 www.orbrann.no,,ØVRE ROMERIKE BRANN OG REDNING IKS,987615516,kommunal-annen,legacy,2026-10-27,TLS 1.2,CurveP521,TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA,RSA-2048,DigiCert Inc,2027-03-03,true,false,,
 www.orkdalsmenighetene.no,,ORKLAND SOKN,976998715,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-03-03,true,false,Cloudflare,
 www.orsta.kommune.no,,ØRSTA KOMMUNE,939461450,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-17,true,true,,
@@ -1053,12 +1052,12 @@ www.os.kirken.no,,NARBUVOLL SOKN,976988531,kirke,pqc,2026-10-27,TLS 1.3,X25519ML
 www.os.kyrkja.no,,OS SOKN,976995155,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-03-04,true,true,Cloudflare,
 www.osbadet.no,,OS IDRETTSPARK BJØRNAFJORDEN KF,990022216,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-03-04,true,true,Fastly,
 www.oseana.no,,OSEANA KUNST- OG KULTURSENTER BJØRNAFJORDEN KF,996347435,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-19,true,false,Cloudflare,
-www.osen.kommune.no,,OSEN KOMMUNE,944350675,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.osen.kommune.no,,OSEN KOMMUNE,944350675,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-22,true,true,Azure Front Door,
 www.osenfjellstyre.no,,OSEN FJELLSTYRE,975733505,stat,error,2026-10-27,,,,,,,false,false,,DNS: no such host
 www.oslo-universitetssykehus.no,,OSLO UNIVERSITETSSYKEHUS HF,993467049,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-22,true,true,Cloudflare,
 www.oslo.kirken.no,,BAKKEHAUGEN SOKN,976987381,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-03-04,true,true,Cloudflare,
 www.oslo.kommune.no,,OSLO KOMMUNE,958935420,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Amazon,2027-04-20,true,true,CloudFront,
-www.oslohavn.no,,Oslo Havn,,kommunal-annen,legacy,2026-10-27,TLS 1.2,X25519,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-03,true,false,,
+www.oslohavn.no,,Oslo Havn,,kommunal-annen,error,2026-12-10,,,,,,,false,false,,tidsavbrudd
 www.oslomet.no,,Senter for profesjonsstudier (SPS),,stat,pqc,2026-11-10,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-08,true,true,Cloudflare,
 www.oslomuseum.no,,OSLO MUSEUM STI,989285661,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-18,true,false,Cloudflare,
 www.oslonye.no,,OSLO NYE TEATER AS,915065805,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-10,true,true,,
@@ -1070,12 +1069,12 @@ www.ostnorskfilm.no,,ØSTNORSK FILMSENTER AS,986480420,kommunal-annen,pqc,2026-1
 www.ostre-toten.kommune.no,,ØSTRE TOTEN KOMMUNE,964949859,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-31,true,true,,
 www.overhalla.kommune.no,,OVERHALLA KOMMUNE,939896600,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-13,true,false,,
 www.ovre-eiker.kommune.no,,ØVRE EIKER KOMMUNE,954597482,kommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-16,true,true,,
-www.oyer.kommune.no,,ØYER KOMMUNE,961381185,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.oyer.kommune.no,,ØYER KOMMUNE,961381185,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-15,true,true,Azure Front Door,
 www.oyestad.menighet.no,,ØYESTAD SOKN,876992132,kirke,tls13,2026-12-06,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-17,true,false,,
 www.oystre-slidre.kommune.no,,ØYSTRE SLIDRE KOMMUNE,961382068,kommune,legacy,2026-12-07,TLS 1.2,X25519,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-19,true,false,,
 www.partifinansiering.no,,partifinansiering.no,,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-02-04,true,false,Cloudflare,
 www.patentstyret.no,,PATENTSTYRET,971526157,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-12,true,true,Fastly,
-www.pauluskirke.org,,PAULUS SOKN,976987225,kirke,error,2026-10-27,,,,,,,false,false,,tidsavbrudd
+www.pauluskirke.org,,PAULUS SOKN,976987225,kirke,error,2026-10-27,,,,,,,false,false,,connect: no route to host
 www.phs.no,,POLITIHØGSKOLEN,974761017,stat,pqc,2026-11-27,TLS 1.3,X25519MLKEM768,TLS_CHACHA20_POLY1305_SHA256,ECDSA-P-256,Hellenic Academic and Research Institutions CA,2027-02-23,true,true,,
 www.plankontoret.net,,PLANMIDT KO,974780380,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-01,true,false,,
 www.politi.no,,AGDER POLITIDISTRIKT,983998275,stat,error,2026-10-27,,,,,,,false,false,,tilkobling avvist
@@ -1091,21 +1090,21 @@ www.rade.kirken.no,,RÅDE SOKN,976986008,kirke,tls13,2026-12-07,TLS 1.3,CurveP38
 www.rade.kommune.no,,RÅDE KOMMUNE,940802652,kommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-16,true,true,,
 www.radetfordyreetikk.no,,Rådet for dyreetikk,,stat,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-4096,Let's Encrypt,2027-02-21,true,true,,
 www.rakkestad.kommune.no,,RAKKESTAD KOMMUNE,945372281,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-27,true,false,,
-www.ralingen.kirken.no,,RÆLINGEN KIRKELIGE FELLESRÅD,976986601,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.ralingen.kirken.no,,RÆLINGEN KIRKELIGE FELLESRÅD,976986601,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-06,true,false,,
 www.ralingen.kommune.no,,RÆLINGEN KOMMUNE,952540556,kommune,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-25,true,true,,
 www.ramsasen.no,,RAMSÅS STATSALLMENNING,990945055,stat,tls13,2026-12-07,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-22,true,false,,
-www.rana.kirken.no,,GRUBEN SOKN,977000181,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.rana.kirken.no,,GRUBEN SOKN,977000181,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-02,true,false,,
 www.rana.kommune.no,,RANA KOMMUNE,872418032,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-17,true,true,,
 www.randaberg.kirken.no,,RANDABERG SOKN,989003364,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-03-02,true,true,Cloudflare,
 www.randaberg.kommune.no,,RANDABERG KOMMUNE,934945514,kommune,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-12,true,true,,
-www.randabergkirkene.no,,RANDABERG KIRKELIGE FELLESRÅD,976993705,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.randabergkirkene.no,,RANDABERG KIRKELIGE FELLESRÅD,976993705,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-05,true,false,,
 www.randesund.no,,RANDESUND SOKN,876992582,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-24,true,false,,
 www.randsfjordmuseene.no,,RANDSFJORDMUSEET AS,987107022,kommunal-annen,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-24,true,false,,
-www.rauma.kirken.no,,EID OG HOLM SOKN,976997522,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
-www.rauma.kommune.no,,RAUMA KOMMUNE,864980902,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.rauma.kirken.no,,EID OG HOLM SOKN,976997522,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-05,true,false,,
+www.rauma.kommune.no,,RAUMA KOMMUNE,864980902,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-05,true,true,Azure Front Door,
 www.rdm.no,,RIDDODUOTTARMUSEAT STI,989999192,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-16,true,false,Cloudflare,
-www.re.kirken.no,,FON SOKN,976990846,kirke,nohttps,2026-12-09,,,,,,,false,false,,
-www.rege.menighet.no,,RÆGE SOKN,976993675,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.re.kirken.no,,FON SOKN,976990846,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-18,true,false,,
+www.rege.menighet.no,,RÆGE SOKN,976993675,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-10,true,false,,
 www.regelradet.no,,REGELRÅDET,916195613,stat,tls13,2026-12-07,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-14,true,true,,
 www.regionnordhordland.no,,REGION NORDHORDLAND HELSEHUS IKS,915031579,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-15,true,false,,
 www.regionraadet.no,,REGIONRÅDET FOR HALLINGDAL,975576469,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-384,Let's Encrypt,2027-02-03,false,false,,
@@ -1116,7 +1115,7 @@ www.regjeringsadvokaten.no,,REGJERINGSADVOKATEN,974761378,stat,pqc,2026-10-27,TL
 www.reinhaldsverket.no,,SØRE SUNNMØRE REINHALDSVERK IKS,987570970,kommunal-annen,legacy,2026-11-09,TLS 1.2,X25519,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2026-09-17,false,false,,
 www.remidt.no,,REMIDT IKS,975936333,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,GoDaddy.com,2027-03-16,true,false,,
 www.rendalen.kirkene.net,,HANESTAD SOKN,976988329,kirke,error,2026-10-27,,,,,,,false,false,,tidsavbrudd
-www.rendalen.kommune.no,,RENDALEN KOMMUNE,940028515,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.rendalen.kommune.no,,RENDALEN KOMMUNE,940028515,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-13,true,true,Azure Front Door,
 www.rennebu.kirken.no,,BERKÅK SOKN,976998634,kirke,nohttps,2026-10-27,,,,,,,false,false,,
 www.rennebu.kommune.no,,RENNEBU KOMMUNE,940083672,kommune,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-25,true,true,,
 www.reno-vest.no,,RENO-VEST IKS,971037202,kommunal-annen,legacy,2026-10-27,TLS 1.2,X25519,TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-16,true,false,,
@@ -1131,9 +1130,9 @@ www.riksmekleren.no,,RIKSMEKLEREN,971524626,stat,tls13,2026-10-27,TLS 1.3,CurveP
 www.riksrevisjonen.no,,RIKSREVISJONEN,974760843,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,DigiCert Inc,2027-04-16,true,true,Azure Front Door,
 www.riksteatret.no,,RIKSTEATRET,974907550,stat,legacy,2026-10-27,TLS 1.2,X25519,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-2048,GlobalSign nv-sa,2027-02-25,true,true,,
 www.rindal.kirken.no,,RINDAL SOKN,975727777,kirke,tls13,2026-12-07,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-18,true,false,,
-www.rindal.kommune.no,,RINDAL KOMMUNE,940138051,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.rindal.kommune.no,,RINDAL KOMMUNE,940138051,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-13,true,true,Azure Front Door,
 www.ringebu.kommune.no,,RINGEBU KOMMUNE,939864970,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,true,,
-www.ringerike.kirken.no,,HAUG SOKN,976989856,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.ringerike.kirken.no,,HAUG SOKN,976989856,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-22,true,false,,
 www.ringerike.kommune.no,,RINGERIKE KOMMUNE,940100925,kommune,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,DigiCert Inc,2027-03-06,true,true,,
 www.ringeriksbadet.no,,RINGERIKSBADET IKS,993822108,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-14,true,false,,
 www.ringsaker.kommune.no,,RINGSAKER KOMMUNE,864950582,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-13,true,false,,
@@ -1167,16 +1166,16 @@ www.sabhf.no,,Bærum sykehus,,stat,error,2026-10-27,,,,,,,false,false,,tidsavbru
 www.saemiensijte.no,,STIFTELSEN SAEMIEN SIJTE,989226487,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-03,true,false,Cloudflare,
 www.salangen.kommune.no,,SALANGEN KOMMUNE,961416388,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-03-03,true,false,,
 www.saltdal.kommune.no,,SALTDAL KOMMUNE,972417734,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-03-05,true,false,,
-www.saltdalkirken.no,,SALTDAL KIRKELIGE FELLESRÅD,977000416,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.saltdalkirken.no,,SALTDAL KIRKELIGE FELLESRÅD,977000416,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-31,true,false,,
 www.saltdalutvikling.no,,SALTDAL UTVIKLING KF,915802699,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-03-01,true,false,,
 www.salten.no,,SALTEN REGIONRÅD - KOMMUNALT OPPGAVEFELLESSKAP,992137258,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-10,true,true,,
-www.saltenbrann.no,,SALTEN BRANN IKS,990565325,kommunal-annen,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.saltenbrann.no,,SALTEN BRANN IKS,990565325,kommunal-annen,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-03,true,true,Azure Front Door,
 www.samas.no,,SÁMI ALLASKUVLA SAMISK HØGSKOLE,971519363,stat,pqc,2026-12-06,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-20,true,true,,
 www.samediggi.no,,SAMEDIGGI / SAMETINGET,974760347,stat,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,true,,
 www.samnanger.kommune.no,,SAMNANGER KOMMUNE,964968985,kommune,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-25,true,true,,
 www.samnanger.kyrkja.no,,SAMNANGER SOKN,976995147,kirke,error,2026-10-27,,,,,,,false,false,,tidsavbrudd
 www.sande.kommune.no,,SANDE KOMMUNE,822534422,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-17,true,true,,
-www.sandefjord.kirken.no,,ARNADAL SOKN,976990978,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.sandefjord.kirken.no,,ARNADAL SOKN,976990978,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-05,true,false,,
 www.sandefjord.kommune.no,,SANDEFJORD KOMMUNE,916882807,kommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-16,true,true,,
 www.sandnes.kommune.no,,SANDNES KOMMUNE,964965137,kommune,tls13,2026-11-06,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-02,true,true,,
 www.sandnesstadion.no,,Sandnes stadion,,kommunal-annen,error,2026-10-27,,,,,,,false,false,,DNS: no such host
@@ -1185,38 +1184,38 @@ www.sarpsborg.com,,SARPSBORG KOMMUNE,938801363,kommune,legacy,2026-10-27,TLS 1.2
 www.sauda.kommune.no,,SAUDA KOMMUNE,964979367,kommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,true,,
 www.sdir.no,,SJØFARTSDIREKTORATET,974761262,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-03-02,true,true,Cloudflare,
 www.seedvault.no,,Svalbard globale frøhvelv,,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,DigiCert Inc,2027-03-25,true,true,Azure Front Door,
-www.sekom.no,,SEKOM SEKRETARIAT KOMMUNALT OPPGÅVEFELLESSKAP,987631554,kommunal-annen,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.sekom.no,,SEKOM SEKRETARIAT KOMMUNALT OPPGÅVEFELLESSKAP,987631554,kommunal-annen,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-20,true,true,Azure Front Door,
 www.sel-fjellstyre.no,,SEL FJELLSTYRE STATSALMENNING,971301953,stat,legacy,2026-10-27,TLS 1.2,X25519,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-01,true,false,,
 www.sel.kirken.no,,HEIDAL SOKN,976988884,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-03-02,true,true,Cloudflare,
-www.sel.kommune.no,,SEL KOMMUNE,939617671,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
-www.selbu.kommune.no,,SELBU KOMMUNE,971197609,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
-www.selbumenighet.no,,SELBU SOKN,976998995,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.sel.kommune.no,,SEL KOMMUNE,939617671,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-15,true,true,Azure Front Door,
+www.selbu.kommune.no,,SELBU KOMMUNE,971197609,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-08,true,true,Azure Front Door,
+www.selbumenighet.no,,SELBU SOKN,976998995,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-31,true,false,,
 www.seljord.kommune.no,,SELJORD KOMMUNE,964963738,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-16,true,false,,
 www.seljordkyrkje.no,,SELJORD KIRKELIGE FELLESRÅD,976991729,kirke,tls13,2026-12-07,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-11,true,false,,
-www.senja-avfall.no,,SENJA AVFALL IKS,931004816,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-14,true,false,,
-www.senja.kirken.no,,BERG SOKN,977001390,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.senja-avfall.no,,SENJA AVFALL IKS,931004816,kommunal-annen,error,2026-12-10,,,,,,,false,false,,tidsavbrudd
+www.senja.kirken.no,,BERG SOKN,977001390,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,false,,
 www.senja.kommune.no,,SENJA KOMMUNE,921369417,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,true,,
-www.senterfornordligefolk.no,,DAVVI ÁLBMOGIID GUOVDDÁS OS / SENTER FOR NORDLIGE FOLK AS,994331795,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-17,true,false,,
+www.senterfornordligefolk.no,,DAVVI ÁLBMOGIID GUOVDDÁS OS / SENTER FOR NORDLIGE FOLK AS,994331795,kommunal-annen,error,2026-12-10,,,,,,,false,false,,tidsavbrudd
 www.setesdal.no,,SETESDAL INTERKOMMUNALT POLITISK RÅD,981543556,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-25,true,true,,
 www.shmil.no,,SØNDRE HELGELAND MILJØVERK,975824845,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-14,true,false,,
 www.sigdal.kommune.no,,SIGDAL KOMMUNE,964962766,kommune,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-25,true,true,,
-www.sigdalkirke.no,,EGGEDAL SOKN,976990102,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.sigdalkirke.no,,EGGEDAL SOKN,976990102,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-28,true,false,,
 www.sigma2.no,,Sigma2,,stat,legacy,2026-10-27,TLS 1.2,X25519,TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-03-06,true,true,,
-www.sikirken.no,,ALSTADHAUG SOKN,976999290,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.sikirken.no,,ALSTADHAUG SOKN,976999290,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-27,true,false,,
 www.sikt.no,,SIKT - KUNNSKAPSSEKTORENS TJENESTELEVERANDØR,919477822,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-01,true,true,Cloudflare,
 www.siljan.kirken.no,,SILJAN SOKN,976991346,kirke,tls13,2026-12-08,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-05,true,false,,
 www.siljan.kommune.no,,SILJAN KOMMUNE,864953042,kommune,pqc,2026-12-07,TLS 1.3,X25519MLKEM768,TLS_CHACHA20_POLY1305_SHA256,RSA-2048,DigiCert Inc,2027-03-19,true,false,,
 www.sim.as,,SUNNHORDLAND INTERKOMMUNALE MILJØVERK IKS,958284837,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-384,Let's Encrypt,2027-01-30,true,false,,
 www.sinsenkirke.no,,SINSEN SOKN,876987252,kirke,legacy,2026-10-27,TLS 1.2,CurveP384,TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256,RSA-4096,Domeneshop AS,2018-12-05,false,false,,
 www.sirdal.kommune.no,,SIRDAL KOMMUNE,964964165,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-23,true,false,,
-www.sirdal.kyrkja.no,,SIRDAL SOKN,876993112,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.sirdal.kyrkja.no,,SIRDAL SOKN,876993112,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-18,true,false,,
 www.sirkula.no,,SIRKULA IKS,916923082,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_128_GCM_SHA256,RSA-2048,GlobalSign nv-sa,2027-04-05,true,true,,
 www.sismo.no,,INNKREVINGSMYNDIGHETEN - OPPDRAGSKRAV,971648198,stat,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256,RSA-2048,Sectigo Limited,2027-01-10,true,false,,
 www.siv.no,,SYKEHUSET I VESTFOLD HF,983975259,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-02-11,true,true,Cloudflare,
 www.sivilforsvaret.no,,Sivilforsvaret,,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-03-03,true,true,Cloudflare,
 www.sivilombudet.no,,SIVILOMBUDET STORTINGETS OMBUD FOR KONTROLL MED FORVALTNINGEN,974761270,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-03-02,true,false,Cloudflare,
-www.sivilrett.no,,STATENS SIVILRETTSFORVALTNING,986186999,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-02-02,true,true,Cloudflare,
-www.sjt.no,,STATENS JERNBANETILSYN,979363974,stat,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.sivilrett.no,,STATENS SIVILRETTSFORVALTNING,986186999,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-384,Let's Encrypt,2027-03-10,true,true,Cloudflare,
+www.sjt.no,,STATENS JERNBANETILSYN,979363974,stat,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-07,true,true,Azure Front Door,
 www.sjukehusapoteka-vest.no,,Sjukehusapoteka Vest,,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-02-28,true,true,Cloudflare,
 www.skatteetaten.no,,SKATTEETATEN,974761076,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,"DigiCert, Inc.",2027-05-27,true,true,Cloudflare,
 www.skaun.kirken.no,,BØRSA SOKN,976998936,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,"cPanel, Inc.",2019-11-20,false,false,,
@@ -1225,11 +1224,11 @@ www.skedsmo.kirken.no,,SKEDSMO KIRKELIGE FELLESRÅD,976986717,kirke,pqc,2026-10-
 www.skien.kirken.no,,BORGESTAD SOKN,976991168,kirke,tls13,2026-12-09,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-16,true,false,,
 www.skien.kommune.no,,SKIEN KOMMUNE,938759839,kommune,pqc,2026-10-31,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,DigiCert Inc,2027-02-26,true,true,,
 www.skienfritidspark.no,,SKIEN FRITIDSPARK KF,990522839,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-28,true,false,,
-www.skienkirke.no,,SKIEN SOKN,974339315,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.skienkirke.no,,SKIEN SOKN,974339315,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-27,true,false,,
 www.skiptvet.kirken.no,,SKIPTVET SOKN,976985958,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-26,true,true,Cloudflare,
 www.skiptvet.kommune.no,,SKIPTVET KOMMUNE,941962726,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-09,true,false,,
-www.skjaak.kommune.no,,SKJÅK KOMMUNE,961381096,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
-www.skjaak.kyrkja.no,,SKJÅK KYRKJELEGE FELLESRÅD,976988779,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.skjaak.kommune.no,,SKJÅK KOMMUNE,961381096,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-15,true,true,Azure Front Door,
+www.skjaak.kyrkja.no,,SKJÅK KYRKJELEGE FELLESRÅD,976988779,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-05,true,false,,
 www.skjervoy.kommune.no,,SKJERVØY KOMMUNE,941812716,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-08,true,false,,
 www.skogerkirke.no,,SKOGER SOKN,976989724,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-03-04,true,false,,
 www.skogmus.no,,NORSK SKOGMUSEUM STI,970964002,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-19,true,true,,
@@ -1238,9 +1237,9 @@ www.skyss.no,,VESTLAND FYLKESKOMMUNE SKYSS,992051825,kommunal-annen,pqc,2026-10-
 www.slagenmenighet.no,,SLAGEN SOKN,976990587,kirke,tls13,2026-12-08,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-12,true,false,,
 www.smg-iks.no,,SETESDAL MILJØ & GJENVINNING IKS,988575941,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-25,true,true,,
 www.smola-kirken.no,,HOPEN SOKN,976998057,kirke,tls13,2026-12-05,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-05,true,false,,
-www.smola.kommune.no,,SMØLA KOMMUNE,945012986,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.smola.kommune.no,,SMØLA KOMMUNE,945012986,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-13,true,true,Azure Front Door,
 www.smolakommune.no,,SMØLA NÆRINGS- OG KULTURSENTER KF,997825705,kommunal-annen,error,2026-10-27,,,,,,,false,false,,DNS: no such host
-www.snaroya-menighet.no,,FORNEBULANDET SOKN,976986350,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.snaroya-menighet.no,,FORNEBULANDET SOKN,976986350,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-02,true,false,,
 www.snasa.kommune.no,,SNÅSA KOMMUNE,964982031,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-17,true,true,,
 www.snasafjellstyre.no,,SNÅSA FJELLSTYRE,971388285,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-13,true,false,Cloudflare,
 www.sodir.no,,SOKKELDIREKTORATET,870917732,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,"DigiCert, Inc.",2027-06-09,true,false,Cloudflare,
@@ -1251,14 +1250,14 @@ www.sognemenighet.no,,SØGNE SOKN,971335386,kirke,tls13,2026-12-07,TLS 1.3,Curve
 www.sognfriluftsrad.no,,"SOGN FRILUFTSRÅD, KOMMUNALT OPPGÅVEFELLESSKAP",933064123,kommunal-annen,pqc,2026-12-03,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-10,true,false,,
 www.soir.no,,SØR-ØSTERDAL INTERKOMMUNALE RENOVASJONSSELSKAP,977041341,kommunal-annen,tls13,2026-12-09,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-10,true,false,,
 www.sokndal.kirken.no,,SOKNDAL SOKN,976993462,kirke,tls13,2026-12-05,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-27,true,false,,
-www.sokndal.kommune.no,,SOKNDAL KOMMUNE,964965692,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.sokndal.kommune.no,,SOKNDAL KOMMUNE,964965692,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-09,true,true,Azure Front Door,
 www.sola.kommune.no,,SOLA KOMMUNE,948243113,kommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-17,true,true,,
 www.solorrenovasjon.no,,SOLØR RENOVASJON IKS,970961747,kommunal-annen,legacy,2026-10-27,TLS 1.2,CurveP384,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,false,,
-www.solumkirkene.no,,MELUM SOKN,976991214,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
-www.solund.kommune.no,,SOLUND KOMMUNE,964967458,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.solumkirkene.no,,MELUM SOKN,976991214,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-09,true,false,,
+www.solund.kommune.no,,SOLUND KOMMUNE,964967458,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-25,true,true,Azure Front Door,
 www.solund.kyrkja.no,,SOLUND SOKN,976995759,kirke,tls13,2026-12-07,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-05,true,false,,
-www.somna.kommune.no,,SØMNA KOMMUNE,944810277,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
-www.sondre-land.kommune.no,,SØNDRE LAND KOMMUNE,961381630,kommune,legacy,2026-10-27,TLS 1.2,X25519,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-03,true,true,,
+www.somna.kommune.no,,SØMNA KOMMUNE,944810277,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-03,true,true,Azure Front Door,
+www.sondre-land.kommune.no,,SØNDRE LAND KOMMUNE,961381630,kommune,error,2026-12-10,,,,,,,false,false,,tidsavbrudd
 www.sondreslagen.no,,SØNDRE SLAGEN SOKN,976990609,kirke,tls13,2026-11-20,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-27,true,false,,
 www.sor-aurdal.kommune.no,,SØR-AURDAL KOMMUNE,961381819,kommune,legacy,2026-12-07,TLS 1.2,X25519,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-27,true,false,,
 www.sor-fron.kommune.no,,SØR-FRON KOMMUNE,941827195,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-16,true,true,,
@@ -1272,7 +1271,7 @@ www.sorost110.no,,SØR-ØST 110 IKS,987066857,kommunal-annen,tls13,2026-10-27,TL
 www.sorreisa.kommune.no,,SØRREISA KOMMUNE,940755603,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-22,true,true,,
 www.sortland.kommune.no,,SORTLAND KOMMUNE / SUORTTÁ SOUHKAN,847737492,kommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,true,,
 www.spesialenheten.no,,SPESIALENHETEN FOR POLITISAKER,987248890,stat,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-4096,Let's Encrypt,2027-02-28,true,true,,
-www.spjelkavik.kyrkjelyd.no,,SPJELKAVIK SOKN,976996925,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.spjelkavik.kyrkjelyd.no,,SPJELKAVIK SOKN,976996925,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-01,true,false,,
 www.spk.no,,Statens pensjonskasse,,stat,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_128_GCM_SHA256,RSA-2048,Sectigo Limited,2027-02-03,true,true,,
 www.sprakradet.no,,SPRÅKRÅDET,971527404,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-26,true,false,Cloudflare,
 www.spydeberg.kirken.no,,SPYDEBERG SOKN,976985877,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-03-03,true,true,Cloudflare,
@@ -1292,40 +1291,40 @@ www.stavanger-konserthus.no,,STAVANGER KONSERTHUS IKS,989887823,kommunal-annen,p
 www.stavanger.kommune.no,,STAVANGER KOMMUNE,964965226,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,DigiCert Inc,2027-03-22,true,true,Azure Front Door,
 www.stavechurch.no,,RINGEBU KIRKELIGE FELLESRÅD,976988965,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-27,true,true,,
 www.stavne.no,,STAVNE INKLUDERING TRONDHEIM KF,923801154,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-22,true,false,,
-www.steigen.kommune.no,,STEIGEN KOMMUNE,962299385,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.steigen.kommune.no,,STEIGEN KOMMUNE,962299385,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-02,true,true,Azure Front Door,
 www.steinkjer-fjellstyre.no,,STEINKJER FJELLSTYRE,975737349,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-06,true,true,,
 www.steinkjer.kommune.no,,STEINKJER KOMMUNE,840029212,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-17,true,true,,
 www.steinkjerbygg.no,,STEINKJERBYGG KF,914310148,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-03-04,true,false,,
 www.sthf.no,,SYKEHUSET TELEMARK HF,983975267,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-02-10,true,true,Cloudflare,
 www.stiftelsenpilar.no,,PILAR - KOMPETANSETJENESTEN FOR PSYKISK HELSE OG BARNEVERN STI,980633004,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-01,true,false,,
-www.stjordal.kommune.no,,STJØRDAL KOMMUNE,939958851,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
-www.stokka.menighet.no,,STOKKA SOKN,971339918,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.stjordal.kommune.no,,STJØRDAL KOMMUNE,939958851,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-08,true,true,Azure Front Door,
+www.stokka.menighet.no,,STOKKA SOKN,971339918,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-08,true,false,,
 www.stolav.no,,ST. OLAVS HOSPITAL HF,883974832,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-02-11,true,true,Cloudflare,
-www.stor-elvdal.kirken.no,,STOR-ELVDAL KIRKELIGE FELLESRÅD,976988299,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.stor-elvdal.kirken.no,,STOR-ELVDAL KIRKELIGE FELLESRÅD,976988299,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,false,,
 www.stor-elvdal.kommune.no,,STOR-ELVDAL KOMMUNE,964948887,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-17,true,true,,
 www.stord.kommune.no,,STORD KOMMUNE,939866914,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-02,true,false,,
 www.storfjord.kommune.no,,STORFJORD KOMMUNE,964994129,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-21,true,false,,
-www.stormen.no,,STORMEN KONSERTHUS BODØ KF,987181338,kommunal-annen,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.stormen.no,,STORMEN KONSERTHUS BODØ KF,987181338,kommunal-annen,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-03,true,true,Azure Front Door,
 www.stortinget.no,,STORTINGET,971524960,stat,legacy,2026-12-04,TLS 1.2,CurveP256,TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384,ECDSA-P-256,Hellenic Academic and Research Institutions CA,2027-04-22,true,true,,
 www.strand.kommune.no,,STRAND KOMMUNE,964978751,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,true,,
-www.strand.kyrkja.no,,JØRPELAND SOKN,976993721,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.strand.kyrkja.no,,JØRPELAND SOKN,976993721,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-21,true,false,,
 www.stranda.kommune.no,,STRANDA KOMMUNE,964980098,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-18,true,true,,
 www.stryn.kommune.no,,STRYN KOMMUNE,963989202,kommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-16,true,true,,
-www.stryn.kyrkja.no,,INNVIK SOKN,976996747,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.stryn.kyrkja.no,,INNVIK SOKN,976996747,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-18,true,false,,
 www.sula.kommune.no,,SULA KOMMUNE,964980543,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-16,true,true,,
-www.suldal.kyrkja.no,,ERFJORD SOKN,976993799,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.suldal.kyrkja.no,,ERFJORD SOKN,976993799,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-18,true,false,,
 www.sum.sf.no,,SUNNFJORD MILJØVERK IKS,970921915,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-19,true,true,Cloudflare,
 www.sundbaten.no,,KRISTIANSUND KOMMUNALE SUNDBÅTVESEN KF,974765780,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-4096,Let's Encrypt,2027-02-09,true,false,,
 www.sunnaas.no,,SUNNAAS SYKEHUS HF,883971752,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-15,true,true,Cloudflare,
-www.sunndal.kommune.no,,SUNNDAL KOMMUNE,964981604,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.sunndal.kommune.no,,SUNNDAL KOMMUNE,964981604,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-05,true,true,Azure Front Door,
 www.sunnhordland.museum.no,,SUNNHORDLAND MUSEUM STI,987670509,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-384,Let's Encrypt,2027-02-03,true,false,,
-www.surnadal.kirken.no,,MO SOKN,876997932,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
-www.surnadal.kommune.no,,SURNADAL KOMMUNE,964981892,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
-www.surnadal.kyrkja.no,,SURNADAL KYRKJELEGE FELLESRÅD,976997956,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.surnadal.kirken.no,,MO SOKN,876997932,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,false,,
+www.surnadal.kommune.no,,SURNADAL KOMMUNE,964981892,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-05,true,true,Azure Front Door,
+www.surnadal.kyrkja.no,,SURNADAL KYRKJELEGE FELLESRÅD,976997956,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,false,,
 www.sus.no,,HELSE STAVANGER HF,983974678,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-384,Let's Encrypt,2027-01-22,true,false,,
 www.svalbardmuseum.no,,STIFTELSEN SVALBARD MUSEUM,989469266,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-15,true,false,,
 www.sveio.kommune.no,,SVEIO KOMMUNE,864967272,kommune,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-25,true,true,,
-www.sveiokyrkja.no,,SVEIO SOKN,876994542,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.sveiokyrkja.no,,SVEIO SOKN,876994542,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-24,true,false,,
 www.svelvik.kirken.no,,SVELVIK SOKN,976990811,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-03-01,true,true,Cloudflare,
 www.svk.no,,SØR-VARANGER KOMMUNE KULTUR OG OPPVEKST,874790192,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-13,true,true,,
 www.sykehusapotek-nord.no,,Sykehusapotek Nord,,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-02-27,true,true,Cloudflare,
@@ -1335,12 +1334,12 @@ www.sykehusbygg.no,,SYKEHUSBYGG HF,814630722,stat,pqc,2026-10-27,TLS 1.3,X25519M
 www.sykehuset-innlandet.no,,SYKEHUSET INNLANDET HF,983971709,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-20,true,true,Cloudflare,
 www.sykehuspartner.no,,SYKEHUSPARTNER HF,914637651,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-16,true,true,Cloudflare,
 www.sykkylven.kommune.no,,SYKKYLVEN KOMMUNE,964980365,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,true,,
-www.sykkylven.kyrkja.no,,IKORNNES SOKN,888511652,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.sykkylven.kyrkja.no,,IKORNNES SOKN,888511652,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-18,true,false,,
 www.sysselmannen.no,,Sysselmesteren på Svalbard,,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-02-18,true,false,Cloudflare,
 www.sysselmesteren.no,,SVALBARDS MILJØVERNFOND,987642491,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-02-23,true,false,Cloudflare,
 www.tana.kommune.no,,DEANU GIELDA / TANA KOMMUNE,943505527,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-11,true,false,,
 www.tangenkirke.no,,TANGEN OG STRØMSØ SOKN,976989694,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-03-04,true,false,,
-www.tanum-menighet.no,,TANUM SOKN,976986334,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.tanum-menighet.no,,TANUM SOKN,976986334,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-02,true,false,,
 www.taubanetilsynet.no,,Taubanetilsynet,,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-14,true,true,Cloudflare,
 www.tbrt.no,,TRØNDELAG BRANN- OG REDNINGSTJENESTE IKS,992047364,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-12,true,true,,
 www.teateribsen.no,,TELEMARK OG VESTFOLD REGIONTEATER AS,930096741,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-15,true,false,,
@@ -1352,17 +1351,17 @@ www.telemark.museum.no,,TELEMARK MUSEUM STI,970946047,kommunal-annen,pqc,2026-10
 www.termportalen.no,,Termportalen,,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-23,true,true,,
 www.time.kommune.no,,TIME KOMMUNE,859223672,kommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-16,true,true,,
 www.tingvatn.no,,TINGVATN FORNMINNEPARK OG BESØKSSENTER IKS,990168199,kommunal-annen,pqc,2026-11-28,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-28,true,false,Cloudflare,
-www.tingvoll.kommune.no,,TINGVOLL KOMMUNE,964981515,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.tingvoll.kommune.no,,TINGVOLL KOMMUNE,964981515,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-09,true,true,Azure Front Door,
 www.tinn.kommune.no,,TINN KOMMUNE,864963552,kommune,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-25,true,true,,
 www.tjeldsund.kommune.no,,DIELDDANUORI SUOHKAN - TJELDSUND KOMMUNE,959469326,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-19,true,false,,
 www.tkmidt.no,,KOMPETANSESENTERET TANNHELSE MIDT TRØNDELAG FKF,924378611,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-03-05,true,true,Cloudflare,
 www.tokke.kommune.no,,TOKKE KOMMUNE,964964521,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-07,true,false,,
-www.tolga.kommune.no,,TOLGA KOMMUNE,940192404,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.tolga.kommune.no,,TOLGA KOMMUNE,940192404,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-06,true,true,Azure Front Door,
 www.toll.no,,TOLLETATEN,974761343,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Sectigo Limited,2027-05-21,true,true,Cloudflare,
 www.torpa-fjellstyre.no,,TORPA FJELLSTYRE,871305862,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-07,true,true,,
-www.torridal.com,,TORRIDAL SOKN,976992512,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.torridal.com,,TORRIDAL SOKN,976992512,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-31,true,false,,
 www.trana.kommune.no,,TRÆNA KOMMUNE,940192692,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-01,true,false,,
-www.trefoldighet.menighet.no,,TREFOLDIGHET SOKN,976992075,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.trefoldighet.menighet.no,,TREFOLDIGHET SOKN,976992075,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-16,true,false,,
 www.trollfjellgeopark.no,,TROLLFJELL FRILUFTSRÅD KOMMUNALT OPPGAVEFELLESSKAP,918083774,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-27,true,false,,
 www.tromsfylke.no,,TROMS FYLKESKOMMUNE,930068128,fylkeskommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-16,true,true,,
 www.tromso.kommune.no,,TROMSØ KOMMUNE,940101808,kommune,pqc,2026-10-28,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-19,true,true,Cloudflare,
@@ -1374,17 +1373,17 @@ www.trysil.kirken.no,,LJØRDALEN SOKN,976988159,kirke,pqc,2026-10-27,TLS 1.3,X25
 www.trysil.kommune.no,,TRYSIL KOMMUNE,864948502,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-17,true,true,,
 www.tso.no,,TRONDHEIM SYMFONIORKESTER & OPERA STI,971434023,stat,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-384,Let's Encrypt,2027-01-26,true,false,,
 www.tvedestrand.kirken.no,,DYPVÅG SOKN,976992199,kirke,error,2026-10-27,,,,,,,false,false,,tilkobling avvist
-www.tvedestrand.kommune.no,,TVEDESTRAND KOMMUNE,964965781,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
-www.tveitmenighet.no,,TVEIT SOKN,976992601,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
-www.tydal.kommune.no,,TYDAL KOMMUNE,864983472,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
-www.tydalmenighet.no,,TYDAL SOKN,976999002,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
-www.tynset.kommune.no,,TYNSET KOMMUNE,940837685,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.tvedestrand.kommune.no,,TVEDESTRAND KOMMUNE,964965781,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-22,true,true,Azure Front Door,
+www.tveitmenighet.no,,TVEIT SOKN,976992601,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-05,true,false,,
+www.tydal.kommune.no,,TYDAL KOMMUNE,864983472,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-08,true,true,Azure Front Door,
+www.tydalmenighet.no,,TYDAL SOKN,976999002,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-31,true,false,,
+www.tynset.kommune.no,,TYNSET KOMMUNE,940837685,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-14,true,true,Azure Front Door,
 www.tynsetkirke.no,,TYNSET KIRKELIGE FELLESRÅD,976988485,kirke,error,2026-10-27,,,,,,,false,false,,tidsavbrudd
 www.tysfjord.kirken.no,,KJØPSVIK SOKN,977000580,kirke,error,2026-10-27,,,,,,,false,false,,tidsavbrudd
 www.tysnes.kommune.no,,TYSNES KOMMUNE,959412340,kommune,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-25,true,true,,
 www.tysnes.kyrkja.no,,TYSNES KYRKJELEGE FELLESRÅD,876994712,kirke,tls13,2026-12-06,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,false,,
-www.tysvaerkirken.no,,BOKN SOKN,976993942,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
-www.tysver.kommune.no,,TYSVÆR KOMMUNE,964979812,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.tysvaerkirken.no,,BOKN SOKN,976993942,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-24,true,false,,
+www.tysver.kommune.no,,TYSVÆR KOMMUNE,964979812,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-10,true,true,Azure Front Door,
 www.udi.no,,UTLENDINGSDIREKTORATET,974760746,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-4096,Let's Encrypt,2027-02-06,true,true,Azure Front Door,
 www.udir.no,,UTDANNINGSDIREKTORATET,970018131,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-02-27,true,true,Cloudflare,
 www.uia.no,,UNIVERSITETET I AGDER,970546200,stat,pqc,2026-11-27,TLS 1.3,X25519MLKEM768,TLS_CHACHA20_POLY1305_SHA256,ECDSA-P-256,Hellenic Academic and Research Institutions CA,2027-05-20,true,true,,
@@ -1393,16 +1392,16 @@ www.uio.no,,UNIVERSITETET I OSLO,971035854,stat,pqc,2026-11-27,TLS 1.3,X25519MLK
 www.uis.no,,UNIVERSITETET I STAVANGER,971564679,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-16,true,false,,
 www.uit.no,,UNIVERSITETET I TROMSØ - NORGES ARKTISKE UNIVERSITET,970422528,stat,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256,ECDSA-P-256,Hellenic Academic and Research Institutions CA,2027-06-14,true,false,,
 www.ukom.no,,STATENS UNDERSØKELSESKOMMISJON FOR HELSE- OG OMSORGSTJENESTEN,921018924,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-25,true,true,Fastly,
-www.ullensaker.kommune.no,,ULLENSAKER KOMMUNE,933649768,kommune,legacy,2026-10-29,TLS 1.2,CurveP384,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-27,true,false,,
+www.ullensaker.kommune.no,,ULLENSAKER KOMMUNE,933649768,kommune,error,2026-12-10,,,,,,,false,false,,tidsavbrudd
 www.ullensvang-statsallmenning.org,,ULLENSVANG FJELLSTYRE,975691225,stat,error,2026-10-27,,,,,,,false,false,,DNS: no such host
-www.ullensvang.kyrkjer.no,,ODDA SOKN,876994852,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.ullensvang.kyrkjer.no,,ODDA SOKN,876994852,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-26,true,false,,
 www.ulleraalkirke.no,,ULLERÅL SOKN,976989813,kirke,error,2026-10-27,,,,,,,false,false,,DNS: no such host
 www.ulstein.kommune.no,,ULSTEIN KOMMUNE,964979456,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-17,true,true,,
 www.ulsteinkyrkje.no,,ULSTEIN SOKN,976997093,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-03-06,true,true,Cloudflare,
 www.ulvik.kommune.no,,ULVIK HERAD,971159928,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-16,true,true,,
 www.undheimkyrkja.no,,UNDHEIM SOKN,984358849,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-13,true,false,,
 www.une.no,,UTLENDINGSNEMNDA,982019095,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,DigiCert Inc,2027-03-24,true,true,Azure Front Door,
-www.unis.no,,UNIVERSITETSSENTERET PÅ SVALBARD AS,985204454,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-09,true,true,,
+www.unis.no,,UNIVERSITETSSENTERET PÅ SVALBARD AS,985204454,stat,error,2026-12-10,,,,,,,false,false,,tidsavbrudd
 www.universitetsavisa.no,,Universitetsavisa,,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Amazon,2027-02-24,true,false,CloudFront,
 www.unn.no,,UNIVERSITETSSYKEHUSET NORD-NORGE HF,983974899,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-21,true,true,Cloudflare,
 www.usn.no,,UNIVERSITETET I SØRØST-NORGE,911770709,stat,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-26,true,false,,
@@ -1411,7 +1410,7 @@ www.utsira.kommune.no,,UTSIRA KOMMUNE,964979901,kommune,tls13,2026-12-07,TLS 1.3
 www.vaaler-he.kommune.no,,VÅLER KOMMUNE,871034222,kommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_128_GCM_SHA256,RSA-2048,GlobalSign nv-sa,2027-04-05,true,true,,
 www.vadso.kommune.no,,VADSØ KOMMUNE,964993602,kommune,error,2026-10-27,,,,,,,false,false,,tidsavbrudd
 www.vaga-fjellstyre.no,,VÅGÅ FJELLSTYRE,970540350,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-11,true,true,,
-www.vaga.kommune.no,,VÅGÅ KOMMUNE,939607706,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.vaga.kommune.no,,VÅGÅ KOMMUNE,939607706,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-15,true,true,Azure Front Door,
 www.vagakyrkja.com,,VÅGÅ SOKN,976988825,kirke,tls13,2026-12-07,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-28,true,false,,
 www.vagan.kommune.no,,VÅGAN KOMMUNE,938644500,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-02-11,true,false,,
 www.vaksdal.kommune.no,,VAKSDAL KOMMUNE,961821967,kommune,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-25,true,true,,
@@ -1419,11 +1418,11 @@ www.valdres.museum.no,,VALDRESMUSEA AS,990209081,kommunal-annen,error,2026-10-27
 www.valdres.no,,VALDRES NATUR- OG KULTURPARK KOMMUNALT OPPGAVEFELLESSKAP,876662132,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-20,true,true,,
 www.valer.kommune.no,,VÅLER KOMMUNE,959272581,kommune,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,RSA-4096,Let's Encrypt,2027-01-09,true,false,,
 www.valg.no,,VALGDIREKTORATET,916132727,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-23,true,true,Cloudflare,
-www.valle.kommune.no,,VALLE KOMMUNE,964966575,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.valle.kommune.no,,VALLE KOMMUNE,964966575,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-22,true,true,Azure Front Door,
 www.vang.kommune.no,,VANG KOMMUNE,961382246,kommune,legacy,2026-12-07,TLS 1.2,X25519,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-27,true,false,,
 www.vanylven.kommune.no,,VANYLVEN KOMMUNE,964978662,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-19,true,true,,
 www.varangermuseum.no,,VARANGER MUSEUM IKS,989349716,kommunal-annen,tls13,2026-11-30,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-03-05,true,false,,
-www.varden.menighet.no,,VARDEN SOKN,876993252,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.varden.menighet.no,,VARDEN SOKN,876993252,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-08,true,false,,
 www.vardo.kommune.no,,VARDØ KOMMUNE,972418048,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-21,true,false,,
 www.vardobaiki.no,,VÁRDOBÁIKI AS,985425329,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-01-16,true,true,,
 www.varoy.kommune.no,,VÆRØY KOMMUNE,964994307,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2026-12-31,true,false,,
@@ -1432,43 +1431,43 @@ www.vedavagenkirke.no,,VEAVÅGEN SOKN,897081032,kirke,error,2026-12-09,,,,,,,fal
 www.vefas.no,,"VEST-FINNMARK AVFALLSSELSKAP, OARJE-FINNMARKKU RIHPAFITNODAT VEFAS IKS",977079403,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-14,true,true,Cloudflare,
 www.vefsn.kirken.no,,DOLSTAD SOKN,977000041,kirke,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-02-28,true,true,Cloudflare,
 www.vefsn.kommune.no,,VEFSN KOMMUNE,844824122,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-27,true,false,,
-www.vega.kommune.no,,VEGA KOMMUNE,941017975,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.vega.kommune.no,,VEGA KOMMUNE,941017975,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-08,true,true,Azure Front Door,
 www.vegamot.no,,VEGAMOT AS,935162718,stat,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-27,true,false,,
-www.vegarshei.kommune.no,,VEGÅRSHEI KOMMUNE,964965048,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.vegarshei.kommune.no,,VEGÅRSHEI KOMMUNE,964965048,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-28,true,true,Azure Front Door,
 www.vegfinans.no,,VEGFINANS BYPAKKE NEDRE GLOMMA AS,960669975,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-18,true,true,,
 www.vegtilsynet.com,,VEGTILSYNET,917928010,stat,nohttps,2026-11-04,,,,,,,false,false,,
-www.vegvesen.no,,STATENS VEGVESEN,971032081,stat,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-2048,GlobalSign nv-sa,2027-03-28,true,true,Cloudflare,
+www.vegvesen.no,,STATENS VEGVESEN,971032081,stat,error,2026-12-10,,,,,,,false,false,,read: connection reset by peer
 www.velferdsetaten.oslo.kommune.no,,OSLO KOMMUNE VELFERDSETATEN,997506413,kommunal-annen,error,2026-10-27,,,,,,,false,false,,DNS: no such host
-www.vennesla.kommune.no,,VENNESLA KOMMUNE,936846777,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.vennesla.kommune.no,,VENNESLA KOMMUNE,936846777,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-31,true,true,Azure Front Door,
 www.verdal.kommune.no,,VERDAL KOMMUNE,938587418,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-17,true,true,,
 www.vestagdermuseet.no,,VEST-AGDER-MUSEET IKS,989072048,kommunal-annen,tls13,2026-11-30,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-13,true,true,,
 www.vestby.kommune.no,,VESTBY KOMMUNE,943485437,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-03-08,true,false,,
 www.vestlandrevisjon.no,,VESTLAND REVISJON KOMMUNALE OPPGÅVEFELLESSKAP,923249478,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-384,Let's Encrypt,2022-10-09,false,false,,
-www.vestnes.kommune.no,,VESTNES KOMMUNE,939901965,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.vestnes.kommune.no,,VESTNES KOMMUNE,939901965,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,true,Azure Front Door,
 www.vestnes.kyrkja.no,,FIKSDAL SOKN,976997468,kirke,tls13,2026-12-07,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-05,true,false,,
 www.vestre-slidre-fjellstyre.no,,VESTRE SLIDRE FJELLSTYRE,871306702,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-02-07,true,true,,
 www.vestre-slidre.kommune.no,,VESTRE SLIDRE KOMMUNE,961382157,kommune,legacy,2026-12-07,TLS 1.2,X25519,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-19,true,false,,
 www.vestre-toten.kommune.no,,VESTRE TOTEN KOMMUNE,971028300,kommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-17,true,true,,
 www.vestreviken.no,,VESTRE VIKEN HF,894166762,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-20,true,true,Cloudflare,
-www.vestvagoy.kirken.no,,BORGE SOKN,877000702,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.vestvagoy.kirken.no,,BORGE SOKN,877000702,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-18,true,false,,
 www.vestvagoy.kommune.no,,VESTVÅGØY KOMMUNE,942570619,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-16,true,true,,
 www.vetinst.no,,VETERINÆRINSTITUTTET,970955623,stat,pqc,2026-12-04,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-03-03,true,false,,
 www.vetlis.no,,VETERINÆRMEDISINSK LEGEMIDDELINFORMASJONSSENTER,975888622,stat,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256,RSA-2048,SSL Corporation,2027-04-08,true,false,,
-www.vevelstad.kommune.no,,VEVELSTAD KOMMUNE,940651034,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.vevelstad.kommune.no,,VEVELSTAD KOMMUNE,940651034,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-02-28,true,true,Azure Front Door,
 www.vibr.no,,VESTFOLD INTERKOMMUNALE BRANNVESEN IKS,982847796,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-01-25,true,false,,
-www.vik.kommune.no,,VIK KOMMUNE,937498764,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
-www.vik.kyrkja.no,,ARNAFJORD SOKN,976995872,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
-www.vikenfilmsenter.no,,VIKEN FILMSENTER AS,997480848,kommunal-annen,pqc,2026-12-09,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-384,Let's Encrypt,2027-02-15,true,false,,
+www.vik.kommune.no,,VIK KOMMUNE,937498764,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-15,true,true,Azure Front Door,
+www.vik.kyrkja.no,,ARNAFJORD SOKN,976995872,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-05,true,false,,
+www.vikenfilmsenter.no,,VIKEN FILMSENTER AS,997480848,kommunal-annen,error,2026-12-10,,,,,,,false,false,,tidsavbrudd
 www.vilvite.no,,BERGEN VITENSENTER AS,989005049,kommunal-annen,tls13,2026-10-27,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-14,true,false,,
-www.vindafjord.kommune.no,,VINDAFJORD KOMMUNE,988893226,kommune,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.vindafjord.kommune.no,,VINDAFJORD KOMMUNE,988893226,kommune,pqc,2026-12-10,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-06,true,true,Azure Front Door,
 www.vinje.kommune.no,,VINJE KOMMUNE,964964610,kommune,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,RSA-2048,Let's Encrypt,2027-03-05,true,false,,
-www.vinje.kyrkja.no,,MØSSTROND SOKN,976991915,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.vinje.kyrkja.no,,MØSSTROND SOKN,976991915,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-05,true,false,,
 www.vitenparken.no,,VITENPARKEN CAMPUS ÅS STI,971255730,stat,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_256_GCM_SHA384,RSA-2048,Let's Encrypt,2027-01-10,true,false,,
 www.viv.no,,VESTFOLD VANN IKS,962351409,kommunal-annen,tls13,2026-12-07,TLS 1.3,CurveP384,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Let's Encrypt,2027-02-23,true,false,,
 www.vlms.no,,VALDRES LOKALMEDISINSKE SENTER - EIENDOM IKS,998436826,kommunal-annen,pqc,2026-10-27,TLS 1.3,X25519MLKEM768,TLS_AES_128_GCM_SHA256,ECDSA-P-256,Google Trust Services,2027-01-25,true,true,Cloudflare,
 www.voiemenighet.no,,VOIE SOKN,976992539,kirke,error,2026-10-27,,,,,,,false,false,,DNS: no such host
 www.volda.kommune.no,,VOLDA KOMMUNE,939760946,kommune,legacy,2026-10-27,TLS 1.2,CurveP256,TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-17,true,true,,
-www.volda.kyrkja.no,,AUSTEFJORD SOKN,976997123,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.volda.kyrkja.no,,AUSTEFJORD SOKN,976997123,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-05,true,false,,
 www.volda.kyrkje.no,,DALSFJORD SOKN,876997142,kirke,error,2026-10-27,,,,,,,false,false,,DNS: no such host
 www.voss.kommune.no,,VOSS HERAD,960510542,kommune,tls13,2026-10-27,TLS 1.3,CurveP256,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-01-16,true,true,,
-www.voss.kyrkja.no,,EVANGER OG BOLSTAD SOKN,976994981,kirke,error,2026-12-09,,,,,,,false,false,,tidsavbrudd
+www.voss.kyrkja.no,,EVANGER OG BOLSTAD SOKN,976994981,kirke,tls13,2026-12-10,TLS 1.3,CurveP384,TLS_AES_256_GCM_SHA384,RSA-3072,Let's Encrypt,2027-03-05,true,false,,

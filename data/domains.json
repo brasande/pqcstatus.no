@@ -1386,6 +1386,20 @@
     ]
   },
   {
+    "host": "kdir.no",
+    "category": "stat",
+    "orgs": [
+      {
+        "orgnr": "918929673",
+        "name": "KLARERINGSDIREKTORATET",
+        "orgForm": "ORGL",
+        "sector": "6100",
+        "municipality": "MOSS",
+        "source": "brreg"
+      }
+    ]
+  },
+  {
     "host": "khio.no",
     "category": "stat",
     "orgs": [
@@ -2486,20 +2500,6 @@
         "municipality": "TRONDHEIM",
         "source": "wikidata",
         "parent": "NORGES TEKNISK-NATURVITENSKAPELIGE UNIVERSITET NTNU"
-      }
-    ]
-  },
-  {
-    "host": "skm.stat.no",
-    "category": "stat",
-    "orgs": [
-      {
-        "orgnr": "918929673",
-        "name": "SIVIL KLARERINGSMYNDIGHET",
-        "orgForm": "ORGL",
-        "sector": "6100",
-        "municipality": "MOSS",
-        "source": "brreg"
       }
     ]
   },
@@ -11876,20 +11876,6 @@
     ]
   },
   {
-    "host": "www.kdir.no",
-    "category": "stat",
-    "orgs": [
-      {
-        "name": "Klareringsdirektoratet",
-        "orgForm": "",
-        "sector": "6100",
-        "municipality": "OSLO",
-        "source": "wikidata",
-        "parent": "JUSTIS- OG BEREDSKAPSDEPARTEMENTET"
-      }
-    ]
-  },
-  {
     "host": "www.kfir.no",
     "category": "stat",
     "orgs": [
@@ -13341,11 +13327,11 @@
         "source": "brreg"
       },
       {
-        "orgnr": "976987861",
+        "orgnr": "976995333",
         "name": "MO SOKN",
         "orgForm": "KIRK",
         "sector": "6500",
-        "municipality": "SØR-ODAL",
+        "municipality": "MODALEN",
         "source": "brreg"
       },
       {
