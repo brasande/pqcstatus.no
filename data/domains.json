@@ -2206,6 +2206,14 @@
     "category": "stat",
     "orgs": [
       {
+        "name": "Pasientreiser",
+        "orgForm": "",
+        "sector": "6100",
+        "municipality": "HAMAR",
+        "source": "wikidata",
+        "parent": "HELSE SØR-ØST RHF"
+      },
+      {
         "orgnr": "918695079",
         "name": "PASIENTREISER HF",
         "orgForm": "SÆR",
@@ -23373,20 +23381,6 @@
         "sector": "6500",
         "municipality": "MOLDE",
         "source": "brreg"
-      }
-    ]
-  },
-  {
-    "host": "www.romsenter.no",
-    "category": "stat",
-    "orgs": [
-      {
-        "name": "Direktoratet for romvirksomhet",
-        "orgForm": "",
-        "sector": "6100",
-        "municipality": "OSLO",
-        "source": "wikidata",
-        "parent": "NÆRINGS- OG FISKERIDEPARTEMENTET"
       }
     ]
   },
