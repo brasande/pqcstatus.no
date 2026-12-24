@@ -1376,12 +1376,12 @@
     "category": "stat",
     "orgs": [
       {
-        "orgnr": "971040238",
-        "name": "STATENS KARTVERK",
-        "orgForm": "ORGL",
+        "name": "Statens kartverk",
+        "orgForm": "",
         "sector": "6100",
-        "municipality": "RINGERIKE",
-        "source": "wikidata"
+        "municipality": "OSLO",
+        "source": "wikidata",
+        "parent": "KOMMUNAL- OG DISTRIKTSDEPARTEMENTET"
       }
     ]
   },
@@ -2958,7 +2958,7 @@
     "category": "stat",
     "orgs": [
       {
-        "name": "NRK1",
+        "name": "NRK3",
         "orgForm": "",
         "sector": "6100",
         "municipality": "OSLO",
@@ -3006,20 +3006,6 @@
         "sector": "6100",
         "municipality": "OSLO",
         "source": "manuell"
-      }
-    ]
-  },
-  {
-    "host": "uso.no",
-    "category": "stat",
-    "orgs": [
-      {
-        "name": "Universitetets symfoniorkester Oslo",
-        "orgForm": "",
-        "sector": "6100",
-        "municipality": "OSLO",
-        "source": "wikidata",
-        "parent": "UNIVERSITETET I OSLO"
       }
     ]
   },
@@ -5936,6 +5922,14 @@
         "source": "wikidata"
       },
       {
+        "orgnr": "926721321",
+        "name": "EIDSIVATING LAGMANNSRETT",
+        "orgForm": "ORGL",
+        "sector": "6100",
+        "municipality": "HAMAR",
+        "source": "wikidata"
+      },
+      {
         "orgnr": "926720481",
         "name": "HÅLOGALAND LAGMANNSRETT",
         "orgForm": "ORGL",
@@ -5949,14 +5943,6 @@
         "orgForm": "ORGL",
         "sector": "6100",
         "municipality": "TRONDHEIM",
-        "source": "wikidata"
-      },
-      {
-        "orgnr": "926721321",
-        "name": "EIDSIVATING LAGMANNSRETT",
-        "orgForm": "ORGL",
-        "sector": "6100",
-        "municipality": "HAMAR",
         "source": "wikidata"
       },
       {
@@ -12857,11 +12843,11 @@
         "source": "brreg"
       },
       {
-        "orgnr": "974761882",
+        "orgnr": "976986555",
         "name": "FROGNER SOKN",
         "orgForm": "KIRK",
         "sector": "6500",
-        "municipality": "OSLO",
+        "municipality": "LILLESTRØM",
         "source": "brreg"
       },
       {
