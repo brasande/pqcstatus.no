@@ -2958,7 +2958,7 @@
     "category": "stat",
     "orgs": [
       {
-        "name": "NRK3",
+        "name": "NRK1",
         "orgForm": "",
         "sector": "6100",
         "municipality": "OSLO",
@@ -3006,6 +3006,20 @@
         "sector": "6100",
         "municipality": "OSLO",
         "source": "manuell"
+      }
+    ]
+  },
+  {
+    "host": "uso.no",
+    "category": "stat",
+    "orgs": [
+      {
+        "name": "Universitetets symfoniorkester Oslo",
+        "orgForm": "",
+        "sector": "6100",
+        "municipality": "OSLO",
+        "source": "wikidata",
+        "parent": "UNIVERSITETET I OSLO"
       }
     ]
   },
@@ -12843,11 +12857,11 @@
         "source": "brreg"
       },
       {
-        "orgnr": "976986555",
+        "orgnr": "974761882",
         "name": "FROGNER SOKN",
         "orgForm": "KIRK",
         "sector": "6500",
-        "municipality": "LILLESTRØM",
+        "municipality": "OSLO",
         "source": "brreg"
       },
       {
