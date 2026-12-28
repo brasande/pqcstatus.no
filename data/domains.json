@@ -823,6 +823,20 @@
     ]
   },
   {
+    "host": "forsvaretsforum.no",
+    "category": "stat",
+    "orgs": [
+      {
+        "name": "Forsvarets forum",
+        "orgForm": "",
+        "sector": "6100",
+        "municipality": "OSLO",
+        "source": "wikidata",
+        "parent": "FORSVARETS FELLESTJENESTER FFT"
+      }
+    ]
+  },
+  {
     "host": "fosen-helse.no",
     "category": "kommunal-annen",
     "orgs": [
@@ -1508,6 +1522,20 @@
         "sector": "6500",
         "municipality": "KRISTIANSAND",
         "source": "brreg"
+      }
+    ]
+  },
+  {
+    "host": "kultur.forsvaret.no",
+    "category": "stat",
+    "orgs": [
+      {
+        "name": "Forsvarets musikk",
+        "orgForm": "",
+        "sector": "6100",
+        "municipality": "OSLO",
+        "source": "wikidata",
+        "parent": "FORSVARETS FELLESTJENESTER FFT"
       }
     ]
   },
@@ -7746,6 +7774,14 @@
         "category": "stat"
       },
       {
+        "orgnr": "988517798",
+        "name": "HEIMEVERNET HV",
+        "orgForm": "ORGL",
+        "sector": "6100",
+        "municipality": "ELVERUM",
+        "source": "wikidata"
+      },
+      {
         "orgnr": "988517720",
         "name": "SJØFORSVARET",
         "orgForm": "ORGL",
@@ -7778,12 +7814,36 @@
         "source": "wikidata"
       },
       {
+        "orgnr": "813098202",
+        "name": "FORSVARETS SPESIALSTYRKER FS",
+        "orgForm": "ORGL",
+        "sector": "6100",
+        "municipality": "OSLO",
+        "source": "wikidata"
+      },
+      {
+        "orgnr": "917618283",
+        "name": "FORSVARETS FELLESTJENESTER FFT",
+        "orgForm": "ORGL",
+        "sector": "6100",
+        "municipality": "OSLO",
+        "source": "wikidata"
+      },
+      {
         "orgnr": "988517607",
         "name": "HÆREN",
         "orgForm": "ORGL",
         "sector": "6100",
         "municipality": "MÅLSELV",
         "source": "brreg"
+      },
+      {
+        "orgnr": "988517747",
+        "name": "LUFTFORSVARET",
+        "orgForm": "ORGL",
+        "sector": "6100",
+        "municipality": "MOSS",
+        "source": "wikidata"
       }
     ]
   },
@@ -12857,11 +12917,11 @@
         "source": "brreg"
       },
       {
-        "orgnr": "976986555",
+        "orgnr": "974761882",
         "name": "FROGNER SOKN",
         "orgForm": "KIRK",
         "sector": "6500",
-        "municipality": "LILLESTRØM",
+        "municipality": "OSLO",
         "source": "brreg"
       },
       {
@@ -23595,6 +23655,20 @@
         "sector": "6500",
         "municipality": "SULDAL",
         "source": "brreg"
+      }
+    ]
+  },
+  {
+    "host": "www.ryg.no",
+    "category": "stat",
+    "orgs": [
+      {
+        "name": "Moss lufthavn, Rygge",
+        "orgForm": "",
+        "sector": "6100",
+        "municipality": "MOSS",
+        "source": "wikidata",
+        "parent": "LUFTFORSVARET"
       }
     ]
   },
