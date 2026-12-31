@@ -12430,14 +12430,6 @@
     "category": "kirke",
     "orgs": [
       {
-        "orgnr": "976999177",
-        "name": "HAMMERFEST KIRKELIGE FELLESRÅD",
-        "orgForm": "KIRK",
-        "sector": "6500",
-        "municipality": "HAMMERFEST",
-        "source": "brreg"
-      },
-      {
         "orgnr": "977001552",
         "name": "HAMMERFEST SOKN",
         "orgForm": "KIRK",
@@ -20656,16 +20648,16 @@
     "category": "kirke",
     "orgs": [
       {
-        "orgnr": "976990463",
-        "name": "NORE OG UVDAL KIRKELIGE FELLESRÅD",
+        "orgnr": "976990439",
+        "name": "NORE SOKN",
         "orgForm": "KIRK",
         "sector": "6500",
         "municipality": "NORE OG UVDAL",
         "source": "brreg"
       },
       {
-        "orgnr": "976990439",
-        "name": "NORE SOKN",
+        "orgnr": "976990463",
+        "name": "NORE, UVDAL OG TUNHOVD SOKN",
         "orgForm": "KIRK",
         "sector": "6500",
         "municipality": "NORE OG UVDAL",
